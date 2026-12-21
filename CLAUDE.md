@@ -6,7 +6,7 @@
 - Brief 2026-12-21: premium, expensive, beautiful, **white**, examples **onebyone.ua + domino.ua**, **mobile first**.
 - Ukrainian only, port **3108**, Chrome. Built by copying ~/Desktop/tilky (domino + onebyone) + the middleware fix from
   ~/Desktop/maska → **do not run `_ig/sync.sh`**.
-- Catalogue: `scripts/catalog.py` — 92 models / 7 cats (puffers 12, outer 16, dresses 10, suits 17, knit 14, basics 9,
+- Catalogue: `scripts/catalog.py` — 92 models / 7 cats (puffers 12, outer 17, dresses 10, suits 16, knit 14, basics 9,
   shoes 14) from posts Sep–Dec 2026. Prices «uah», model numbers (`code` → «Модель № …» in details, searchable), sizes,
   colours, materials from captions. Other houses' names used as fabric names in captions («плащівка монклер», «твід
   Шанель») are NOT repeated. New = posted ≥ 2026-11-20. Reel frames with burnt-in prices/stickers are cut with `CROP`.
