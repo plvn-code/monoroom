@@ -1,0 +1,6134 @@
+{
+ "products": [
+  {
+   "slug": "pufer-lak-222",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Пуфер «Лак»"
+   },
+   "price": 2590,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS–S",
+    "M–L"
+   ],
+   "lead": {
+    "ru": "Улюблена модель сезону у трендовій лаковій тканині. Наповнювач — біопух: теплий, невагомий, до −20 °C. Знімний капюшон на блискавці, низ стягується резинкою з металевими стопорами."
+   },
+   "details": [
+    {
+     "ru": "Модель № 222"
+    },
+    {
+     "ru": "Наповнювач — біопух, можна прати в машинці"
+    },
+    {
+     "ru": "Тримає до −20 °C"
+    },
+    {
+     "ru": "Знімний капюшон на блискавці"
+    },
+    {
+     "ru": "Низ на резинці з металевими стопорами"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfgpxqZjQhT_2",
+      "DfgpxqZjQhT_0",
+      "DfgpxqZjQhT_4",
+      "DfgpxqZjQhT_7"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfgpxqZjQhT_9",
+      "DfgpxqZjQhT_10",
+      "DfgpxqZjQhT_11",
+      "DhIumAlNYzO_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfgpxqZjQhT_2",
+    "DfgpxqZjQhT_0",
+    "DfgpxqZjQhT_4",
+    "DfgpxqZjQhT_7",
+    "DfgpxqZjQhT_9",
+    "DfgpxqZjQhT_10",
+    "DfgpxqZjQhT_11",
+    "DhIumAlNYzO_f4"
+   ],
+   "source": "DfgpxqZjQhT",
+   "date": "2026-12-19",
+   "isNew": true
+  },
+  {
+   "slug": "pufer-bubble",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Пуфер «Bubble»"
+   },
+   "price": 3150,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Теплий, об’ємний, легкий і стильний. Еко-лебединий пух, плащівка люкс і щільна якісна підкладка. Манжет на резинці, капюшон відстібається."
+   },
+   "details": [
+    {
+     "ru": "Еко-лебединий пух"
+    },
+    {
+     "ru": "Плащівка люкс, щільна підкладка"
+    },
+    {
+     "ru": "Манжети на резинці"
+    },
+    {
+     "ru": "Капюшон відстібається"
+    },
+    {
+     "ru": "Кольори: чорний глянець / мат · шоколад глянець / мат · бургунді · молоко · синій"
+    }
+   ],
+   "colors": [
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бургунді"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "DgKd8k2Dcxy_0",
+      "DgKd8k2Dcxy_1",
+      "DgKd8k2Dcxy_3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний глянець"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dg7sbTVtN_j_f2",
+      "Dg7sbTVtN_j_f5",
+      "Dg7sbTVtN_j_f9"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад глянець"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DhAwmNjtyXk_f2",
+      "DhAwmNjtyXk_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DgKd8k2Dcxy_0",
+    "DgKd8k2Dcxy_1",
+    "DgKd8k2Dcxy_3",
+    "Dg7sbTVtN_j_f2",
+    "Dg7sbTVtN_j_f5",
+    "Dg7sbTVtN_j_f9",
+    "DhAwmNjtyXk_f2",
+    "DhAwmNjtyXk_f4"
+   ],
+   "source": "DgKd8k2Dcxy",
+   "date": "2026-12-14",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-zymova-007",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Куртка зимова"
+   },
+   "price": 2700,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS–S (42–44)",
+    "M–L (46–48)"
+   ],
+   "lead": {
+    "ru": "Легка, об’ємна та дуже тепла куртка для холодної погоди. Плащівка «Лаке» з наповнювачем біопух, капюшон відстібається, по низу — куліска, яка затягується."
+   },
+   "details": [
+    {
+     "ru": "Модель № 007"
+    },
+    {
+     "ru": "Плащівка «Лаке», наповнювач біопух"
+    },
+    {
+     "ru": "Капюшон відстібається"
+    },
+    {
+     "ru": "Куліска по низу"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DguBrqtjc20_2",
+      "DguBrqtjc20_1",
+      "DguBrqtjc20_3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DguBrqtjc20_5",
+      "DguBrqtjc20_4",
+      "DguBrqtjc20_6"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DguBrqtjc20_8",
+      "DguBrqtjc20_9",
+      "DguBrqtjc20_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DguBrqtjc20_2",
+    "DguBrqtjc20_1",
+    "DguBrqtjc20_3",
+    "DguBrqtjc20_5",
+    "DguBrqtjc20_4",
+    "DguBrqtjc20_6",
+    "DguBrqtjc20_8",
+    "DguBrqtjc20_9",
+    "DguBrqtjc20_7"
+   ],
+   "source": "DguBrqtjc20",
+   "date": "2026-12-09",
+   "isNew": true
+  },
+  {
+   "slug": "puhovyk-bliss",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Пуховик «Bliss»"
+   },
+   "price": 4800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XXS",
+    "XS–S",
+    "M–L"
+   ],
+   "lead": {
+    "ru": "Пуховик із лакової плащівки з наповнювачем еко-пух — до −25 °C. Пояс знімний, капюшон на змійці теж знімається, внизу — регулятори."
+   },
+   "details": [
+    {
+     "ru": "Лакова плащівка, еко-пух"
+    },
+    {
+     "ru": "Тримає до −25 °C"
+    },
+    {
+     "ru": "Знімний пояс і капюшон"
+    },
+    {
+     "ru": "Регулятори по низу"
+    },
+    {
+     "ru": "Дві кишені"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Dflym6lt9tp_f3",
+      "Dflym6lt9tp_f1",
+      "Dflym6lt9tp_f6",
+      "Dflym6lt9tp_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dflym6lt9tp_f3",
+    "Dflym6lt9tp_f1",
+    "Dflym6lt9tp_f6",
+    "Dflym6lt9tp_f9"
+   ],
+   "source": "Dflym6lt9tp",
+   "date": "2026-11-11",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-697",
+   "cat": "puffers",
+   "fabric": "plash",
+   "name": {
+    "ru": "Куртка з біопухом"
+   },
+   "price": 2950,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–M",
+    "M–L",
+    "L–XL"
+   ],
+   "lead": {
+    "ru": "Коротка куртка з плащівки на біопуху — до −20 °C. Повсякденна база, яка тримає форму і пасує і до джинсів, і до спортивних костюмів."
+   },
+   "details": [
+    {
+     "ru": "Модель № 697"
+    },
+    {
+     "ru": "Плащівка, наповнювач біопух"
+    },
+    {
+     "ru": "Тримає до −20 °C"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "De_iLvzN0Ej_f0",
+      "De_iLvzN0Ej_f2",
+      "De_iLvzN0Ej_f3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "De_iLvzN0Ej_f7",
+      "De_iLvzN0Ej_f8"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "De_iLvzN0Ej_f1",
+      "De_iLvzN0Ej_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "De_iLvzN0Ej_f0",
+    "De_iLvzN0Ej_f2",
+    "De_iLvzN0Ej_f3",
+    "De_iLvzN0Ej_f7",
+    "De_iLvzN0Ej_f8",
+    "De_iLvzN0Ej_f1",
+    "De_iLvzN0Ej_f6"
+   ],
+   "source": "De_iLvzN0Ej",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "pufer-lak-kolory",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Пуфер лаковий oversize"
+   },
+   "price": 2300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Пуфери в найбажаніших кольорах сезону. Еко-пух люкс-якості, часткове утеплення термопідкладкою, знімний капюшон — на холодну осінь і зиму."
+   },
+   "details": [
+    {
+     "ru": "Еко-пух люкс-якості — делікатне прання при 30°, пух не збивається"
+    },
+    {
+     "ru": "Частково утеплений термопідкладкою"
+    },
+    {
+     "ru": "Знімний капюшон"
+    },
+    {
+     "ru": "Розмір універсальний: плечі 50 см, ПОГ 60, рукав від шва 66, довжина 56–57 см"
+    },
+    {
+     "ru": "Кольори: лак шоколад · лак перламутр · лак синій · матовий тіффані · матовий барбі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Лак синій"
+     },
+     "hex": "#1d2640",
+     "photos": [
+      "Dej_yNxjfKV_0",
+      "Dej_yNxjfKV_1",
+      "Dej_yNxjfKV_3"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Лак шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Dej_yNxjfKV_5",
+      "Dej_yNxjfKV_6",
+      "Dej_yNxjfKV_7"
+     ]
+    },
+    {
+     "id": "pearl",
+     "name": {
+      "ru": "Лак перламутр"
+     },
+     "hex": "#e9e6df",
+     "photos": [
+      "Dej_yNxjfKV_9",
+      "Dej_yNxjfKV_10",
+      "Dej_yNxjfKV_11"
+     ]
+    },
+    {
+     "id": "tiffany",
+     "name": {
+      "ru": "Матовий тіффані"
+     },
+     "hex": "#9fd8d0",
+     "photos": [
+      "Dej_yNxjfKV_13"
+     ]
+    }
+   ],
+   "photos": [
+    "Dej_yNxjfKV_0",
+    "Dej_yNxjfKV_1",
+    "Dej_yNxjfKV_3",
+    "Dej_yNxjfKV_5",
+    "Dej_yNxjfKV_6",
+    "Dej_yNxjfKV_7",
+    "Dej_yNxjfKV_9",
+    "Dej_yNxjfKV_10",
+    "Dej_yNxjfKV_11",
+    "Dej_yNxjfKV_13"
+   ],
+   "source": "Dej_yNxjfKV",
+   "date": "2026-10-16",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-bordo",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Куртка бордо з біопухом"
+   },
+   "price": 4850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Глянцева бордова куртка на біопуху зі знімним капюшоном. У комплекті — чохол для зберігання та транспортування."
+   },
+   "details": [
+    {
+     "ru": "Утеплювач — біопух"
+    },
+    {
+     "ru": "Капюшон знімний"
+    },
+    {
+     "ru": "Чохол для зберігання в комплекті"
+    }
+   ],
+   "colors": [
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "Decm0aCjRIi_1",
+      "Decm0aCjRIi_0",
+      "Decm0aCjRIi_2",
+      "Decm0aCjRIi_6"
+     ]
+    }
+   ],
+   "photos": [
+    "Decm0aCjRIi_1",
+    "Decm0aCjRIi_0",
+    "Decm0aCjRIi_2",
+    "Decm0aCjRIi_6"
+   ],
+   "source": "Decm0aCjRIi",
+   "date": "2026-10-13",
+   "isNew": false
+  },
+  {
+   "slug": "pufer-crush",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Пуфер «Crush»"
+   },
+   "price": 5300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Наш бестселер. Водовідштовхувальна поверхня, біопух, затяжки знизу, кишені на магнітах і знімний капюшон. Готові до швидкої відправки в обмеженій кількості."
+   },
+   "details": [
+    {
+     "ru": "Водовідштовхувальна поверхня"
+    },
+    {
+     "ru": "Наповнювач — біопух"
+    },
+    {
+     "ru": "Кишені на магнітах, затяжки знизу"
+    },
+    {
+     "ru": "Капюшон знімний"
+    },
+    {
+     "ru": "Довжина 70 см · рукав 60 см · ширина 56 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "electric",
+     "name": {
+      "ru": "Синій електрик"
+     },
+     "hex": "#1f3fae",
+     "photos": [
+      "DeFWgDdtI63_f2",
+      "DeFWgDdtI63_f0",
+      "DeFWgDdtI63_f6",
+      "DeFWgDdtI63_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeFWgDdtI63_f2",
+    "DeFWgDdtI63_f0",
+    "DeFWgDdtI63_f6",
+    "DeFWgDdtI63_f3"
+   ],
+   "source": "DeFWgDdtI63",
+   "date": "2026-10-04",
+   "isNew": false
+  },
+  {
+   "slug": "puhovyk-mini",
+   "cat": "puffers",
+   "fabric": "plash",
+   "name": {
+    "ru": "Пуховик міні з коміром"
+   },
+   "price": 3500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Короткий пуховик з високим коміром: водовідштовхувальна плащівка, штучний пух, рукав на манжеті та кишені на змійці."
+   },
+   "details": [
+    {
+     "ru": "Водовідштовхувальна плащівка, підкладка 100% поліестер"
+    },
+    {
+     "ru": "Наповнювач — штучний пух"
+    },
+    {
+     "ru": "Рукав 59 · довжина 59 · ширина по грудях 60 см"
+    },
+    {
+     "ru": "Кольори: молочний · бордо глянець / мат"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DdWK5Z8javC_0",
+      "DdWK5Z8javC_2",
+      "DdWK5Z8javC_5",
+      "DdWK5Z8javC_9"
+     ]
+    },
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо глянець"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "DdYW-wLDVdx_1",
+      "DdYW-wLDVdx_0",
+      "DdYW-wLDVdx_4",
+      "DdYW-wLDVdx_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdWK5Z8javC_0",
+    "DdWK5Z8javC_2",
+    "DdWK5Z8javC_5",
+    "DdWK5Z8javC_9",
+    "DdYW-wLDVdx_1",
+    "DdYW-wLDVdx_0",
+    "DdYW-wLDVdx_4",
+    "DdYW-wLDVdx_7"
+   ],
+   "source": "DdWK5Z8javC",
+   "date": "2026-09-24",
+   "isNew": false
+  },
+  {
+   "slug": "pufer-madrid",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Пуфер «Madrid»"
+   },
+   "price": 4200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46 (підійде на 48)"
+   ],
+   "lead": {
+    "ru": "Глянцева водовідштовхувальна плащівка і біопух. Застібка й кнопки, низ регулюється гумкою, рукави на гумці, капюшон знімається на кнопках."
+   },
+   "details": [
+    {
+     "ru": "Водовідштовхувальна глянцева плащівка"
+    },
+    {
+     "ru": "Наповнювач — біопух"
+    },
+    {
+     "ru": "2 внутрішні + 2 зовнішні кишені"
+    },
+    {
+     "ru": "Довжина по спинці 54 см · ширина 55 см · рукав 54 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Глянцевий темно-синій"
+     },
+     "hex": "#1d2640",
+     "photos": [
+      "DdT3jKGNsWN_f0",
+      "DdT3jKGNsWN_f4",
+      "DdT3jKGNsWN_f6",
+      "DdT3jKGNsWN_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdT3jKGNsWN_f0",
+    "DdT3jKGNsWN_f4",
+    "DdT3jKGNsWN_f6",
+    "DdT3jKGNsWN_f8"
+   ],
+   "source": "DdT3jKGNsWN",
+   "date": "2026-09-15",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-transformer-bloom",
+   "cat": "puffers",
+   "fabric": "plash",
+   "name": {
+    "ru": "Куртка-трансформер «Bloom»"
+   },
+   "price": 2990,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Куртка, яка за мить стає жилетом. Верх — щільна водонепроникна плащівка «Еммі»."
+   },
+   "details": [
+    {
+     "ru": "Водонепроникна плащівка «Еммі»"
+    },
+    {
+     "ru": "Знімні рукава — куртка або жилет"
+    },
+    {
+     "ru": "Кольори: чорний · сірий · шоколад · молочний · рожевий барбі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DeH--KUN41R_f2",
+      "DeH--KUN41R_f1",
+      "DeH--KUN41R_f5",
+      "DeH--KUN41R_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DeH--KUN41R_f2",
+    "DeH--KUN41R_f1",
+    "DeH--KUN41R_f5",
+    "DeH--KUN41R_f9"
+   ],
+   "source": "DeH--KUN41R",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "zhylet-frensis",
+   "cat": "puffers",
+   "fabric": "lak",
+   "name": {
+    "ru": "Жилет «Френсіс»"
+   },
+   "price": 2400,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46",
+    "48–52"
+   ],
+   "lead": {
+    "ru": "Лаковий жилет на біопуху з кнопками — дві кишені зовні по боках і дві внутрішні. Додає теплий шар будь-якому образу."
+   },
+   "details": [
+    {
+     "ru": "Водовідштовхувальна лакова плащівка, біопух"
+    },
+    {
+     "ru": "Довжина по спинці 54 / 56 см"
+    },
+    {
+     "ru": "Кольори: шоколад · темний шоколад · молоко · блакитний · винний · чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DdB5B_DjVm8_1",
+      "DdB5B_DjVm8_3",
+      "DdB5B_DjVm8_5"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdGgUnVN-Lo_f3",
+      "DdGgUnVN-Lo_f8",
+      "DdB5B_DjVm8_12"
+     ]
+    },
+    {
+     "id": "wine",
+     "name": {
+      "ru": "Винний"
+     },
+     "hex": "#6e1427",
+     "photos": [
+      "DdB5B_DjVm8_7",
+      "DdB5B_DjVm8_6"
+     ]
+    },
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b9cfe6",
+     "photos": [
+      "DdB5B_DjVm8_9",
+      "DdB5B_DjVm8_8",
+      "DdB5B_DjVm8_10"
+     ]
+    }
+   ],
+   "photos": [
+    "DdB5B_DjVm8_1",
+    "DdB5B_DjVm8_3",
+    "DdB5B_DjVm8_5",
+    "DdGgUnVN-Lo_f3",
+    "DdGgUnVN-Lo_f8",
+    "DdB5B_DjVm8_12",
+    "DdB5B_DjVm8_7",
+    "DdB5B_DjVm8_6",
+    "DdB5B_DjVm8_9",
+    "DdB5B_DjVm8_8",
+    "DdB5B_DjVm8_10"
+   ],
+   "source": "DdB5B_DjVm8",
+   "date": "2026-09-10",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-milano",
+   "cat": "outer",
+   "fabric": "plash",
+   "name": {
+    "ru": "Куртка «Milano»"
+   },
+   "price": 4800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Матова водовідштовхувальна плащівка на мембрані, комір з екохутра, утеплення Silicon Fill. Комір знімається, пасок у комплекті, резинка по низу й на рукавах регулює силует."
+   },
+   "details": [
+    {
+     "ru": "Плащівка на мембрані, утеплення Silicon Fill 150"
+    },
+    {
+     "ru": "Знімний комір з екохутра на кнопках і ґудзиках"
+    },
+    {
+     "ru": "Пасок у комплекті"
+    },
+    {
+     "ru": "Зовнішні та внутрішні кишені, застібка на ґудзики"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Беж"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "DgzbXR8DTaH_0",
+      "DgzbXR8DTaH_1"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgzbXR8DTaH_2",
+      "DgzbXR8DTaH_3"
+     ]
+    },
+    {
+     "id": "mocha",
+     "name": {
+      "ru": "Мокко"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DgzbXR8DTaH_4",
+      "DgzbXR8DTaH_5"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DgzbXR8DTaH_6",
+      "DgzbXR8DTaH_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DgzbXR8DTaH_0",
+    "DgzbXR8DTaH_1",
+    "DgzbXR8DTaH_2",
+    "DgzbXR8DTaH_3",
+    "DgzbXR8DTaH_4",
+    "DgzbXR8DTaH_5",
+    "DgzbXR8DTaH_6",
+    "DgzbXR8DTaH_7"
+   ],
+   "source": "DgzbXR8DTaH",
+   "date": "2026-12-11",
+   "isNew": true
+  },
+  {
+   "slug": "shuba-191",
+   "cat": "outer",
+   "fabric": "fur",
+   "name": {
+    "ru": "Шуба з еко-хутра"
+   },
+   "price": 4250,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Довга шуба з еко-хутра з утепленою підкладкою — головний акцент зимового гардероба."
+   },
+   "details": [
+    {
+     "ru": "Модель № 191"
+    },
+    {
+     "ru": "Еко-хутро, утеплений підклад"
+    },
+    {
+     "ru": "Колір — як на фото"
+    }
+   ],
+   "colors": [
+    {
+     "id": "leo",
+     "name": {
+      "ru": "Сніговий леопард"
+     },
+     "hex": "#c9b9a0",
+     "photos": [
+      "Dg7kTE9jek1_1",
+      "Dg7kTE9jek1_3",
+      "Dg7kTE9jek1_4",
+      "Dg7kTE9jek1_6"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg7kTE9jek1_1",
+    "Dg7kTE9jek1_3",
+    "Dg7kTE9jek1_4",
+    "Dg7kTE9jek1_6"
+   ],
+   "source": "Dg7kTE9jek1",
+   "date": "2026-12-14",
+   "isNew": true
+  },
+  {
+   "slug": "shubka-016",
+   "cat": "outer",
+   "fabric": "fur",
+   "name": {
+    "ru": "Пухнаста шубка"
+   },
+   "price": 2650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–M",
+    "M–L"
+   ],
+   "lead": {
+    "ru": "Біла шубка з густим ворсом і красивим об’ємним коміром. Вільний крій, зручні кишені та застібка на кнопки."
+   },
+   "details": [
+    {
+     "ru": "Модель № 016"
+    },
+    {
+     "ru": "Екохутро + підкладка, виробник — Туреччина"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "Dg3HgNxjcpN_0",
+      "Dg3HgNxjcpN_1",
+      "Dg3HgNxjcpN_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg3HgNxjcpN_0",
+    "Dg3HgNxjcpN_1",
+    "Dg3HgNxjcpN_2"
+   ],
+   "source": "Dg3HgNxjcpN",
+   "date": "2026-12-12",
+   "isNew": true
+  },
+  {
+   "slug": "parka-na-khutri",
+   "cat": "outer",
+   "fabric": "fur",
+   "name": {
+    "ru": "Зимова парка на хутрі"
+   },
+   "price": 4100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–M"
+   ],
+   "lead": {
+    "ru": "Парка люкс-фабрики повністю на хутрі — дуже тепла. Хутро знімне, застібається на ґудзики."
+   },
+   "details": [
+    {
+     "ru": "Повністю на хутрі, хутро знімне"
+    },
+    {
+     "ru": "Плечі 59 · рукав 71 · ПОГ 68 · довжина 63 см"
+    },
+    {
+     "ru": "Кольори: шоколад · хакі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfWperJDR0-_1",
+      "DfWperJDR0-_2",
+      "DfWperJDR0-_5",
+      "DfWperJDR0-_9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfWperJDR0-_1",
+    "DfWperJDR0-_2",
+    "DfWperJDR0-_5",
+    "DfWperJDR0-_9"
+   ],
+   "source": "DfWperJDR0-",
+   "date": "2026-11-05",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-z-khutrom-2509",
+   "cat": "outer",
+   "fabric": "fur",
+   "name": {
+    "ru": "Куртка з натуральним хутром"
+   },
+   "price": 4250,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Тепла куртка з об’ємним коміром із натурального хутра."
+   },
+   "details": [
+    {
+     "ru": "Модель № 2509"
+    }
+   ],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DepPjLuDWql_1",
+      "DepPjLuDWql_4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DepPjLuDWql_3",
+      "DepPjLuDWql_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DepPjLuDWql_1",
+    "DepPjLuDWql_4",
+    "DepPjLuDWql_3",
+    "DepPjLuDWql_2"
+   ],
+   "source": "DepPjLuDWql",
+   "date": "2026-10-18",
+   "isNew": false
+  },
+  {
+   "slug": "palto-kashemir",
+   "cat": "outer",
+   "fabric": "wool",
+   "name": {
+    "ru": "Пальто з кашеміру"
+   },
+   "price": 2450,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–XL"
+   ],
+   "lead": {
+    "ru": "Oversize-пальто з поясом з м’якого кашеміру з ворсом на атласній підкладці — об’ємне і дуже зручне під великі светри та шарфи. Гарні перестрочки, кишені, нашивка на рукаві."
+   },
+   "details": [
+    {
+     "ru": "Модель № 2040"
+    },
+    {
+     "ru": "Кашемір з ворсом, атласна підкладка"
+    },
+    {
+     "ru": "Пояс у комплекті"
+    },
+    {
+     "ru": "Довжина 126 · рукав 77 · ОГ 120 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DdfxT2qDUu0_0",
+      "DdfxT2qDUu0_1",
+      "DdfxT2qDUu0_2"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Беж"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "DdfxT2qDUu0_3",
+      "DdfxT2qDUu0_4"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#8e8e8e",
+     "photos": [
+      "DdfxT2qDUu0_8",
+      "DdfxT2qDUu0_7",
+      "DdfxT2qDUu0_6"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdfxT2qDUu0_9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdfxT2qDUu0_0",
+    "DdfxT2qDUu0_1",
+    "DdfxT2qDUu0_2",
+    "DdfxT2qDUu0_3",
+    "DdfxT2qDUu0_4",
+    "DdfxT2qDUu0_8",
+    "DdfxT2qDUu0_7",
+    "DdfxT2qDUu0_6",
+    "DdfxT2qDUu0_9"
+   ],
+   "source": "DdfxT2qDUu0",
+   "date": "2026-09-20",
+   "isNew": false
+  },
+  {
+   "slug": "trench-09",
+   "cat": "outer",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Укорочений тренч"
+   },
+   "price": 2100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Укорочений тренч з натурального котону з кулісою на талії: залиште вільнішим або підкресліть талію. Щільний котон добре тримає форму."
+   },
+   "details": [
+    {
+     "ru": "Модель № 09"
+    },
+    {
+     "ru": "100% котон + підкладка"
+    },
+    {
+     "ru": "Кольори: шоколад · чорний · беж"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Беж"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "DeYlEckNnof_f3",
+      "DeYlEckNnof_f4",
+      "DeYlEckNnof_f2",
+      "DeYlEckNnof_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeYlEckNnof_f3",
+    "DeYlEckNnof_f4",
+    "DeYlEckNnof_f2",
+    "DeYlEckNnof_f8"
+   ],
+   "source": "DeYlEckNnof",
+   "date": "2026-10-12",
+   "isNew": false
+  },
+  {
+   "slug": "trench-flirt",
+   "cat": "outer",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Тренч «Flirt»"
+   },
+   "price": 3650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Котоновий тренч на металевій застібці з планкою на кнопках; талія регулюється шнурівкою з фіксатором."
+   },
+   "details": [
+    {
+     "ru": "100% котон, підкладка — віскоза"
+    },
+    {
+     "ru": "Під замовлення 40 і 48–52 (2–6 робочих днів, +300 ₴)"
+    },
+    {
+     "ru": "Довжина по спинці 58 см · рукав 55 см"
+    },
+    {
+     "ru": "Кольори: молоко · червоний · беж · блакитний · темно-синій"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "Dc-Ziz1NMhQ_f6",
+      "Dc-Ziz1NMhQ_f0",
+      "Dc-Ziz1NMhQ_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc-Ziz1NMhQ_f6",
+    "Dc-Ziz1NMhQ_f0",
+    "Dc-Ziz1NMhQ_f8"
+   ],
+   "source": "Dc-Ziz1NMhQ",
+   "date": "2026-09-07",
+   "isNew": false
+  },
+  {
+   "slug": "trench-116",
+   "cat": "outer",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Укорочений тренч з коміром"
+   },
+   "price": 1890,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Oversize 42–46"
+   ],
+   "lead": {
+    "ru": "Укорочений тренч з розкішним акцентним коміром, який миттєво збирає погляди."
+   },
+   "details": [
+    {
+     "ru": "Модель № 116"
+    },
+    {
+     "ru": "Джинс-котон, підкладка"
+    },
+    {
+     "ru": "Кольори: шоколад · світло-бежевий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "lightbeige",
+     "name": {
+      "ru": "Світло-бежевий"
+     },
+     "hex": "#efe6cf",
+     "photos": [
+      "Dc8IN-Tt375_f1",
+      "Dc8IN-Tt375_f4",
+      "Dc8IN-Tt375_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc8IN-Tt375_f1",
+    "Dc8IN-Tt375_f4",
+    "Dc8IN-Tt375_f7"
+   ],
+   "source": "Dc8IN-Tt375",
+   "date": "2026-09-06",
+   "isNew": false
+  },
+  {
+   "slug": "vitrovka-kivi",
+   "cat": "outer",
+   "fabric": "plash",
+   "name": {
+    "ru": "Вітровка «Ківі»"
+   },
+   "price": 2850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Вітровка з водовідштовхувальної плащівки на мембрані: блискавка, планка на кнопках, накладні кишені, капюшон, низ регулюється гумкою."
+   },
+   "details": [
+    {
+     "ru": "Плащівка на мембрані, підкладка — віскоза"
+    },
+    {
+     "ru": "Під замовлення 40 і 48–52 (2–6 робочих днів, +300 ₴)"
+    },
+    {
+     "ru": "Довжина по спинці 62 см · рукав 54 см"
+    },
+    {
+     "ru": "Кольори: яскраво-червоний · бежевий · чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Яскраво-червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DdloqA5N35p_f1",
+      "DdloqA5N35p_f3",
+      "DdloqA5N35p_f7",
+      "DdloqA5N35p_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdloqA5N35p_f1",
+    "DdloqA5N35p_f3",
+    "DdloqA5N35p_f7",
+    "DdloqA5N35p_f9"
+   ],
+   "source": "DdloqA5N35p",
+   "date": "2026-09-22",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-kira",
+   "cat": "outer",
+   "fabric": "wool",
+   "name": {
+    "ru": "Бомбер «Кіра»"
+   },
+   "price": 3350,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Бомбер з дуже м’якої пальтової тканини: кнопки й застібка, широкі рукави, низ регулюється гумкою з фіксаторами."
+   },
+   "details": [
+    {
+     "ru": "70% ангора, 20% віскоза, 10% вовна"
+    },
+    {
+     "ru": "2 кишені зовні, 1 внутрішня"
+    },
+    {
+     "ru": "Довжина по спинці 56 см · рукав 51 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#3b3b3d",
+     "photos": [
+      "DdJrqvCNTtd_f1",
+      "DdJrqvCNTtd_f3"
+     ]
+    },
+    {
+     "id": "powder",
+     "name": {
+      "ru": "Пудра"
+     },
+     "hex": "#e8cfc8",
+     "photos": [
+      "DdJrqvCNTtd_f4"
+     ]
+    },
+    {
+     "id": "butter",
+     "name": {
+      "ru": "Масло"
+     },
+     "hex": "#efe0a6",
+     "photos": [
+      "DdJrqvCNTtd_f6",
+      "DdJrqvCNTtd_f7"
+     ]
+    },
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#b9cfe6",
+     "photos": [
+      "DdJrqvCNTtd_f9"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DdJrqvCNTtd_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdJrqvCNTtd_f1",
+    "DdJrqvCNTtd_f3",
+    "DdJrqvCNTtd_f4",
+    "DdJrqvCNTtd_f6",
+    "DdJrqvCNTtd_f7",
+    "DdJrqvCNTtd_f9",
+    "DdJrqvCNTtd_f0"
+   ],
+   "source": "DdJrqvCNTtd",
+   "date": "2026-09-11",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-ekoshkira",
+   "cat": "outer",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Бомбер із зернистої екошкіри"
+   },
+   "price": 2400,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Шикарний бомбер із зернистої екошкіри люкс-якості на підкладці. Є і в чорному."
+   },
+   "details": [
+    {
+     "ru": "Модель № 2545"
+    },
+    {
+     "ru": "Екошкіра, на підкладці"
+    },
+    {
+     "ru": "S: ПОГ 60, довжина 64, рукав 74 · M: 61 / 65 / 75 · L: 62 / 66 / 76"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Dc-QInKDQpQ_1",
+      "Dc-QInKDQpQ_4",
+      "Dc-QInKDQpQ_6",
+      "Dc-QInKDQpQ_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc-QInKDQpQ_1",
+    "Dc-QInKDQpQ_4",
+    "Dc-QInKDQpQ_6",
+    "Dc-QInKDQpQ_0"
+   ],
+   "source": "Dc-QInKDQpQ",
+   "date": "2026-09-25",
+   "isNew": false
+  },
+  {
+   "slug": "kosukha-pid-zamshu",
+   "cat": "outer",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Косуха під замшу"
+   },
+   "price": 2400,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Нова косуха під замшу — якість топ, на підкладці."
+   },
+   "details": [
+    {
+     "ru": "Модель № 2512-1"
+    },
+    {
+     "ru": "На підкладці"
+    },
+    {
+     "ru": "S: ПОГ 68, рукав 53, довжина 64 · M: 69 / 54 / 65 · L: 70 / 55 / 66"
+    }
+   ],
+   "colors": [
+    {
+     "id": "camel",
+     "name": {
+      "ru": "Кемел"
+     },
+     "hex": "#b08a64",
+     "photos": [
+      "DdqqHFdtNxy_f0",
+      "DdqqHFdtNxy_f3",
+      "DdqqHFdtNxy_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DdqqHFdtNxy_f0",
+    "DdqqHFdtNxy_f3",
+    "DdqqHFdtNxy_f5"
+   ],
+   "source": "DdqqHFdtNxy",
+   "date": "2026-09-24",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-049",
+   "cat": "outer",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Бомбер oversize"
+   },
+   "price": 2150,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Вільний крій і об’ємні рукави, блискавка та зручні кишені. Легко робить особливим навіть найпростіший образ."
+   },
+   "details": [
+    {
+     "ru": "Модель № 049"
+    },
+    {
+     "ru": "Котон меморі, утеплювач синтепон 150 г/м²"
+    },
+    {
+     "ru": "Манжети з рібани"
+    },
+    {
+     "ru": "ОГ 120 · довжина 53 · рукав від шиї 75 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DeWOcz3DbCP_0",
+      "DeWOcz3DbCP_1",
+      "DeWOcz3DbCP_4",
+      "DeWOcz3DbCP_6"
+     ]
+    }
+   ],
+   "photos": [
+    "DeWOcz3DbCP_0",
+    "DeWOcz3DbCP_1",
+    "DeWOcz3DbCP_4",
+    "DeWOcz3DbCP_6"
+   ],
+   "source": "DeWOcz3DbCP",
+   "date": "2026-10-11",
+   "isNew": false
+  },
+  {
+   "slug": "bomber-750",
+   "cat": "outer",
+   "fabric": "plash",
+   "name": {
+    "ru": "Бомбер з капюшоном"
+   },
+   "price": 1950,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Спортивний бомбер з плащівки на підкладці з капюшоном із двонитки та яскравими нашивками."
+   },
+   "details": [
+    {
+     "ru": "Модель № 750"
+    },
+    {
+     "ru": "Плащівка, підкладка, капюшон — двонитка"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "De9ZjDUjR3H_0",
+      "De9ZjDUjR3H_1",
+      "De9ZjDUjR3H_2"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#e9b7c6",
+     "photos": [
+      "De9ZjDUjR3H_3",
+      "De9ZjDUjR3H_4"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "De9ZjDUjR3H_5",
+      "De9ZjDUjR3H_6"
+     ]
+    }
+   ],
+   "photos": [
+    "De9ZjDUjR3H_0",
+    "De9ZjDUjR3H_1",
+    "De9ZjDUjR3H_2",
+    "De9ZjDUjR3H_3",
+    "De9ZjDUjR3H_4",
+    "De9ZjDUjR3H_5",
+    "De9ZjDUjR3H_6"
+   ],
+   "source": "De9ZjDUjR3H",
+   "date": "2026-10-26",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-kvity",
+   "cat": "outer",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Куртка з квітковим візерунком"
+   },
+   "price": 2850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42 (S/M)",
+    "44 (M/L)"
+   ],
+   "lead": {
+    "ru": "Ефектна фактура з об’ємним квітковим візерунком, вільна посадка й комфортний крій — акцент, який робить образ особливим."
+   },
+   "details": [
+    {
+     "ru": "Довжина 52 см · рукав від шва 70 см"
+    },
+    {
+     "ru": "Об’єм грудей 100 см (42)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожеві квіти"
+     },
+     "hex": "#e9b7c6",
+     "photos": [
+      "Ddt-F_BDTYC_0",
+      "Ddt-F_BDTYC_1",
+      "Ddt-F_BDTYC_3"
+     ]
+    },
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Блакитні квіти"
+     },
+     "hex": "#b9cfe6",
+     "photos": [
+      "Ddt-F_BDTYC_4",
+      "Ddt-F_BDTYC_5"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddt-F_BDTYC_0",
+    "Ddt-F_BDTYC_1",
+    "Ddt-F_BDTYC_3",
+    "Ddt-F_BDTYC_4",
+    "Ddt-F_BDTYC_5"
+   ],
+   "source": "Ddt-F_BDTYC",
+   "date": "2026-09-25",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsova-kurtka",
+   "cat": "outer",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Джинсова куртка"
+   },
+   "price": 1790,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Укорочений крій, об’ємні рукави та вільна посадка — джинсова куртка, яка одразу робить образ стильним."
+   },
+   "details": [
+    {
+     "ru": "Модель № 5071"
+    },
+    {
+     "ru": "Виробник — Туреччина"
+    },
+    {
+     "ru": "Довжина 48 · груди 120 · рукав 73 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "denim",
+     "name": {
+      "ru": "Індиго"
+     },
+     "hex": "#1d2640",
+     "photos": [
+      "DdLq1mSjV_y_1",
+      "DdLq1mSjV_y_4",
+      "DdLq1mSjV_y_7",
+      "DdLq1mSjV_y_9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdLq1mSjV_y_1",
+    "DdLq1mSjV_y_4",
+    "DdLq1mSjV_y_7",
+    "DdLq1mSjV_y_9"
+   ],
+   "source": "DdLq1mSjV_y",
+   "date": "2026-09-12",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-korset-kara",
+   "cat": "dresses",
+   "fabric": "satin",
+   "name": {
+    "ru": "Корсетна сукня «KARA»"
+   },
+   "price": 4300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Втілення витонченості та грайливості. Сукня регулюється шнурівкою по всій довжині — для бездоганної посадки на різних типах фігури."
+   },
+   "details": [
+    {
+     "ru": "Щільний сатин lux"
+    },
+    {
+     "ru": "Шнурівка по всій довжині"
+    },
+    {
+     "ru": "Кольори: шампань · шоколад · червоний · чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DgSTPUMDZQq_4",
+      "DgSTPUMDZQq_0"
+     ]
+    },
+    {
+     "id": "champagne",
+     "name": {
+      "ru": "Шампань"
+     },
+     "hex": "#e8d9bf",
+     "photos": [
+      "DgSTPUMDZQq_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DgSTPUMDZQq_4",
+    "DgSTPUMDZQq_0",
+    "DgSTPUMDZQq_1"
+   ],
+   "source": "DgSTPUMDZQq",
+   "date": "2026-11-28",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-paietky-1255",
+   "cat": "dresses",
+   "fabric": "sequin",
+   "name": {
+    "ru": "Сукня з паєтками"
+   },
+   "price": 2150,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS–S",
+    "S–M",
+    "M–L"
+   ],
+   "lead": {
+    "ru": "Міні з халтер-вирізом і відкритою спиною: паєтка на велюрі та трикотажна підкладка. Сяє на кожному святі."
+   },
+   "details": [
+    {
+     "ru": "Модель № 1255"
+    },
+    {
+     "ru": "Паєтка на велюрі, трикотажна підкладка"
+    },
+    {
+     "ru": "Розміри під замовлення"
+    },
+    {
+     "ru": "Кольори: бордо · чорний · темно-синій · шоколад · зелений · пудра · срібло"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dg7rK4hNB9A_f2",
+      "Dg7rK4hNB9A_f1",
+      "Dg7rK4hNB9A_f8",
+      "Dg7rK4hNB9A_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg7rK4hNB9A_f2",
+    "Dg7rK4hNB9A_f1",
+    "Dg7rK4hNB9A_f8",
+    "Dg7rK4hNB9A_f9"
+   ],
+   "source": "Dg7rK4hNB9A",
+   "date": "2026-12-14",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-maxi-sitka",
+   "cat": "dresses",
+   "fabric": "sequin",
+   "name": {
+    "ru": "Сукня максі з сітки"
+   },
+   "price": 2250,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS–M"
+   ],
+   "lead": {
+    "ru": "Нереальна сукня в довжину максі: еластична сітка на підкладці з сітки — не світиться."
+   },
+   "details": [
+    {
+     "ru": "Єдиний розмір XS–M"
+    },
+    {
+     "ru": "Довжина 110 см, підклад — 90 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий блиск"
+     },
+     "hex": "#e8d9bf",
+     "photos": [
+      "Dg5lSB3jaqM_0",
+      "Dg5lSB3jaqM_1",
+      "Dg5lSB3jaqM_3",
+      "Dg5lSB3jaqM_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dg5lSB3jaqM_0",
+    "Dg5lSB3jaqM_1",
+    "Dg5lSB3jaqM_3",
+    "Dg5lSB3jaqM_2"
+   ],
+   "source": "Dg5lSB3jaqM",
+   "date": "2026-12-13",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-atlas-1558",
+   "cat": "dresses",
+   "fabric": "satin",
+   "name": {
+    "ru": "Атласна сукня з мереживом"
+   },
+   "price": 2350,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42",
+    "44",
+    "46"
+   ],
+   "lead": {
+    "ru": "Атласна сукня з корсетним ліфом і мереживом по краю — для вечірніх зустрічей і корпоративів."
+   },
+   "details": [
+    {
+     "ru": "Модель № 1558"
+    },
+    {
+     "ru": "Атлас"
+    },
+    {
+     "ru": "Кольори: чорний · молочний · шоколад"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgsHOxGNPZ9_f0",
+      "DgsHOxGNPZ9_f2",
+      "DgsHOxGNPZ9_f8",
+      "DgsHOxGNPZ9_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DgsHOxGNPZ9_f0",
+    "DgsHOxGNPZ9_f2",
+    "DgsHOxGNPZ9_f8",
+    "DgsHOxGNPZ9_f4"
+   ],
+   "source": "DgsHOxGNPZ9",
+   "date": "2026-12-08",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-burgundi",
+   "cat": "dresses",
+   "fabric": "velvet",
+   "name": {
+    "ru": "Міні-сукня бургунді"
+   },
+   "price": 1900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Міні-сукня з регульованою довжиною: еластичний трикотаж лайкра підкреслює силует і забезпечує комфортну посадку."
+   },
+   "details": [
+    {
+     "ru": "Модель № 52597"
+    },
+    {
+     "ru": "Трикотаж лайкра"
+    },
+    {
+     "ru": "Довжина 82 см (регулюється)"
+    },
+    {
+     "ru": "На моделі 175 см — розмір S"
+    }
+   ],
+   "colors": [
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бургунді"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "DgM5d7ftI2t_f1",
+      "DgM5d7ftI2t_f2",
+      "DgM5d7ftI2t_f8",
+      "DgM5d7ftI2t_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DgM5d7ftI2t_f1",
+    "DgM5d7ftI2t_f2",
+    "DgM5d7ftI2t_f8",
+    "DgM5d7ftI2t_f7"
+   ],
+   "source": "DgM5d7ftI2t",
+   "date": "2026-11-26",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-oksamyt-1277",
+   "cat": "dresses",
+   "fabric": "velvet",
+   "name": {
+    "ru": "Оксамитова сукня"
+   },
+   "price": 1590,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S–M",
+    "M–L"
+   ],
+   "lead": {
+    "ru": "Оксамитова міні з об’ємними плечима і декоративними кишенями — святкова класика."
+   },
+   "details": [
+    {
+     "ru": "Модель № 1277"
+    },
+    {
+     "ru": "Оксамит"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfSf4PmjU7K_0",
+      "DfSf4PmjU7K_2",
+      "DfSf4PmjU7K_4",
+      "DfSf4PmjU7K_6"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfSf4PmjU7K_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfSf4PmjU7K_0",
+    "DfSf4PmjU7K_2",
+    "DfSf4PmjU7K_4",
+    "DfSf4PmjU7K_6",
+    "DfSf4PmjU7K_3"
+   ],
+   "source": "DfSf4PmjU7K",
+   "date": "2026-11-03",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-sitka-1343",
+   "cat": "dresses",
+   "fabric": "sequin",
+   "name": {
+    "ru": "Сукня з сітки та мережива"
+   },
+   "price": 1350,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "44–46"
+   ],
+   "lead": {
+    "ru": "Чорна сукня, яка говорить сама за себе: напівпрозора сітка, делікатне мереживо, драпірування і акцентний шлейф."
+   },
+   "details": [
+    {
+     "ru": "Модель № 1343"
+    },
+    {
+     "ru": "Масло + сітка"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний + беж"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfPxlDTNciz_f0",
+      "DfPxlDTNciz_f8",
+      "DfPxlDTNciz_f3",
+      "DfPxlDTNciz_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DfPxlDTNciz_f0",
+    "DfPxlDTNciz_f8",
+    "DfPxlDTNciz_f3",
+    "DfPxlDTNciz_f5"
+   ],
+   "source": "DfPxlDTNciz",
+   "date": "2026-11-02",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-dabl-zhatka-460",
+   "cat": "dresses",
+   "fabric": "velvet",
+   "name": {
+    "ru": "Сукня з драпіруванням"
+   },
+   "price": 1050,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Фактурна дабл-жатка, приталений силует, витончене драпірування і довгі рукави — для побачення, корпоративу чи вечірки."
+   },
+   "details": [
+    {
+     "ru": "Модель № 460"
+    },
+    {
+     "ru": "Тканина — дабл-жатка"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgdENHLDZGE_0",
+      "DgdENHLDZGE_1",
+      "DgdENHLDZGE_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DgdENHLDZGE_0",
+    "DgdENHLDZGE_1",
+    "DgdENHLDZGE_2"
+   ],
+   "source": "DgdENHLDZGE",
+   "date": "2026-12-02",
+   "isNew": true
+  },
+  {
+   "slug": "suknia-volany-52591",
+   "cat": "dresses",
+   "fabric": "satin",
+   "name": {
+    "ru": "Сукня з воланами"
+   },
+   "price": 2050,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "Об’ємні рукави, акцентна талія та пишна спідниця з воланами. У комплекті — шорти."
+   },
+   "details": [
+    {
+     "ru": "Модель № 52591"
+    },
+    {
+     "ru": "Шовковиста віскоза"
+    },
+    {
+     "ru": "Довжина 80 см · рукав 60 см"
+    },
+    {
+     "ru": "Шорти в комплекті"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dd17ID2NQGQ_f1",
+      "Dd17ID2NQGQ_f8",
+      "Dd17ID2NQGQ_f9",
+      "Dd17ID2NQGQ_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd17ID2NQGQ_f1",
+    "Dd17ID2NQGQ_f8",
+    "Dd17ID2NQGQ_f9",
+    "Dd17ID2NQGQ_f5"
+   ],
+   "source": "Dd17ID2NQGQ",
+   "date": "2026-09-28",
+   "isNew": false
+  },
+  {
+   "slug": "suknia-mini-shovk-462",
+   "cat": "dresses",
+   "fabric": "satin",
+   "name": {
+    "ru": "Шовкова міні-сукня"
+   },
+   "price": 1450,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Легка міні з турецького шовку — наша новинка, «просто підпал»."
+   },
+   "details": [
+    {
+     "ru": "Модель № 462"
+    },
+    {
+     "ru": "Шовк, Туреччина"
+    },
+    {
+     "ru": "Кольори: молоко · рожевий · блакитний · бежевий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DcwV0wrDaCh_1",
+      "DcwV0wrDaCh_0",
+      "DcwV0wrDaCh_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DcwV0wrDaCh_1",
+    "DcwV0wrDaCh_0",
+    "DcwV0wrDaCh_2"
+   ],
+   "source": "DcwV0wrDaCh",
+   "date": "2026-09-01",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-tvid-shorty-128",
+   "cat": "suits",
+   "fabric": "tweed",
+   "name": {
+    "ru": "Твідовий костюм із шортами"
+   },
+   "price": 2060,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Фактурний твід з ледь вловимим сяйвом: укорочений жакет з коміром-стійкою та акцентними ґудзиками і шорти з комфортною посадкою. Для святкового сезону, вечірніх зустрічей і корпоративів."
+   },
+   "details": [
+    {
+     "ru": "Модель № 128"
+    },
+    {
+     "ru": "Преміальний твід з люрексом"
+    },
+    {
+     "ru": "Жакет тримає форму"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgVNMCnDUXW_0",
+      "DgVNMCnDUXW_2",
+      "DgSEKF4NuJv_f3",
+      "DgSEKF4NuJv_f7"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DgF6Me1twMJ_f1",
+      "DgF6Me1twMJ_f6",
+      "DgF6Me1twMJ_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DgVNMCnDUXW_0",
+    "DgVNMCnDUXW_2",
+    "DgSEKF4NuJv_f3",
+    "DgSEKF4NuJv_f7",
+    "DgF6Me1twMJ_f1",
+    "DgF6Me1twMJ_f6",
+    "DgF6Me1twMJ_f7"
+   ],
+   "source": "DgVNMCnDUXW",
+   "date": "2026-11-29",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-tvid-118",
+   "cat": "suits",
+   "fabric": "tweed",
+   "name": {
+    "ru": "Твідовий костюм"
+   },
+   "price": 2160,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Класичний французький шик: баланс стриманої вишуканості та міського стилю. Для офісу, вечірніх зустрічей і фотосесій."
+   },
+   "details": [
+    {
+     "ru": "Модель № 118"
+    },
+    {
+     "ru": "Твід"
+    },
+    {
+     "ru": "Кольори: білий · чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdOd0FDtkfB_f3",
+      "DdOd0FDtkfB_f1",
+      "DdOd0FDtkfB_f5",
+      "DdOd0FDtkfB_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdOd0FDtkfB_f3",
+    "DdOd0FDtkfB_f1",
+    "DdOd0FDtkfB_f5",
+    "DdOd0FDtkfB_f9"
+   ],
+   "source": "DdOd0FDtkfB",
+   "date": "2026-09-13",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-ella",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "Костюм «Ella»"
+   },
+   "price": 3890,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Total-knit образ у глибокому відтінку: об’ємний светр з високим коміром і спущеним плечем та широкі в’язані штани. М’яка фактурна пряжа зберігає тепло."
+   },
+   "details": [
+    {
+     "ru": "50% вовна, 10% мохер, 40% акрил"
+    },
+    {
+     "ru": "Светр: довжина 71 см · штани: довжина 104 см"
+    },
+    {
+     "ru": "Виготовлення 6–9 робочих днів"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfCU4PxtB4A_f0",
+      "DfCU4PxtB4A_f5",
+      "DfCU4PxtB4A_f3",
+      "DfCU4PxtB4A_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfCU4PxtB4A_f0",
+    "DfCU4PxtB4A_f5",
+    "DfCU4PxtB4A_f3",
+    "DfCU4PxtB4A_f9"
+   ],
+   "source": "DfCU4PxtB4A",
+   "date": "2026-10-28",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-alba",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "Костюм «Alba»"
+   },
+   "price": 2690,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "В’язаний костюм із вовною: кофта на блискавці та прямі штани."
+   },
+   "details": [
+    {
+     "ru": "30% вовна, 70% акрил"
+    },
+    {
+     "ru": "Передзамовлення — 1,5–2 тижні"
+    },
+    {
+     "ru": "Кольори: сірий · молоко · синій"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Синій"
+     },
+     "hex": "#1d2640",
+     "photos": [
+      "DdmgRIDtLK0_f1",
+      "DdmgRIDtLK0_f7",
+      "DdmgRIDtLK0_f9",
+      "DdmgRIDtLK0_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DdmgRIDtLK0_f1",
+    "DdmgRIDtLK0_f7",
+    "DdmgRIDtLK0_f9",
+    "DdmgRIDtLK0_f4"
+   ],
+   "source": "DdmgRIDtLK0",
+   "date": "2026-11-22",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-kosy-2560",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "В’язаний костюм з косами"
+   },
+   "price": 2750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Мінімалізм, який виглядає розкішно: фактурна в’язка, акцентні коси та актуальний oversize-крій."
+   },
+   "details": [
+    {
+     "ru": "Модель № 2560"
+    },
+    {
+     "ru": "Виробник — Туреччина"
+    },
+    {
+     "ru": "Светр: довжина 49 см · обхват грудей 128 см"
+    },
+    {
+     "ru": "Штани: довжина 103 см · талія 64–80 см"
+    },
+    {
+     "ru": "Кольори: молочний · беж · шоколад · графіт"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DezS9iSDepP_0",
+      "DezS9iSDepP_2",
+      "DezS9iSDepP_3",
+      "DezS9iSDepP_5"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DezS9iSDepP_9",
+      "DezS9iSDepP_10",
+      "DezS9iSDepP_12"
+     ]
+    }
+   ],
+   "photos": [
+    "DezS9iSDepP_0",
+    "DezS9iSDepP_2",
+    "DezS9iSDepP_3",
+    "DezS9iSDepP_5",
+    "DezS9iSDepP_9",
+    "DezS9iSDepP_10",
+    "DezS9iSDepP_12"
+   ],
+   "source": "DezS9iSDepP",
+   "date": "2026-10-22",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-413",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "Трикотажний костюм на кулісках"
+   },
+   "price": 2650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–48"
+   ],
+   "lead": {
+    "ru": "Джемпер вільного крою на кулісці та широкі штани з кулісками внизу — носіть прямими або затягніть, як джогери. М’який і приємний до тіла."
+   },
+   "details": [
+    {
+     "ru": "Модель № 413"
+    },
+    {
+     "ru": "Виробник — Туреччина"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DfePtXfN8xt_f1",
+      "DfePtXfN8xt_f3",
+      "DfePtXfN8xt_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfePtXfN8xt_f1",
+    "DfePtXfN8xt_f3",
+    "DfePtXfN8xt_f8"
+   ],
+   "source": "DfePtXfN8xt",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-23004",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "Повсякденний трикотажний костюм"
+   },
+   "price": 2150,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–48"
+   ],
+   "lead": {
+    "ru": "Об’ємний джемпер і широкі брюки з еластичною вставкою в поясі. Поєднуйте з масивними черевиками чи кросівками, а зверху — oversize-пальто."
+   },
+   "details": [
+    {
+     "ru": "Модель № 23004"
+    },
+    {
+     "ru": "Джемпер: довжина 66–70 см · ОГ 100 см"
+    },
+    {
+     "ru": "Штани: довжина 109 см"
+    },
+    {
+     "ru": "Кольори: шоколад · чорний · молоко · капучино · графіт"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DgO-eCZDcpm_0",
+      "DgO-eCZDcpm_1",
+      "DgO-eCZDcpm_3",
+      "DgO-eCZDcpm_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DgO-eCZDcpm_0",
+    "DgO-eCZDcpm_1",
+    "DgO-eCZDcpm_3",
+    "DgO-eCZDcpm_5"
+   ],
+   "source": "DgO-eCZDcpm",
+   "date": "2026-11-27",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-teddy",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Костюм «Teddy»"
+   },
+   "price": 2650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Барашок, а всередині — фліс. Рукави на резинках, низ кофти і штанів на затяжках. Дві довжини штанів."
+   },
+   "details": [
+    {
+     "ru": "Барашок на флісі"
+    },
+    {
+     "ru": "Довжина штанів 105 або 111 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "Dej6XD6t9W4_f0",
+      "Dej6XD6t9W4_f3",
+      "Dej6XD6t9W4_f9",
+      "Dej6XD6t9W4_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dej6XD6t9W4_f0",
+    "Dej6XD6t9W4_f3",
+    "Dej6XD6t9W4_f9",
+    "Dej6XD6t9W4_f7"
+   ],
+   "source": "Dej6XD6t9W4",
+   "date": "2026-10-16",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-052",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Костюм з худі на блискавці"
+   },
+   "price": 1920,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42/44",
+    "46/48"
+   ],
+   "lead": {
+    "ru": "Об’ємне худі з подвійним капюшоном і широкі штани: носіть як палаццо або затягніть знизу — два настрої в одному комплекті."
+   },
+   "details": [
+    {
+     "ru": "Модель № 052"
+    },
+    {
+     "ru": "Турецька тринитка на флісі"
+    },
+    {
+     "ru": "Кольори: синій · хакі · чорний · меланж · шоколад · темно-синій"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgPDypBt-LY_f1",
+      "DgPDypBt-LY_f3",
+      "DgPDypBt-LY_f8",
+      "DgPDypBt-LY_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DgPDypBt-LY_f1",
+    "DgPDypBt-LY_f3",
+    "DgPDypBt-LY_f8",
+    "DgPDypBt-LY_f6"
+   ],
+   "source": "DgPDypBt-LY",
+   "date": "2026-11-27",
+   "isNew": true
+  },
+  {
+   "slug": "kostium-032",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Теплий костюм з худі"
+   },
+   "price": 1650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42/44",
+    "46/48"
+   ],
+   "lead": {
+    "ru": "Худі на замку і штани палаццо із затяжками — можна носити як джогери. Подвійний капюшон, манжети з рібани."
+   },
+   "details": [
+    {
+     "ru": "Модель № 032"
+    },
+    {
+     "ru": "Турецька тринитка на флісі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "melange",
+     "name": {
+      "ru": "Меланж"
+     },
+     "hex": "#b9b8b4",
+     "photos": [
+      "Deg0yx-Da5b_0",
+      "Deg0yx-Da5b_1",
+      "Deg0yx-Da5b_3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Deg0yx-Da5b_5",
+      "Deg0yx-Da5b_6",
+      "Deg0yx-Da5b_7"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Deg0yx-Da5b_8",
+      "Deg0yx-Da5b_9",
+      "Deg0yx-Da5b_11"
+     ]
+    }
+   ],
+   "photos": [
+    "Deg0yx-Da5b_0",
+    "Deg0yx-Da5b_1",
+    "Deg0yx-Da5b_3",
+    "Deg0yx-Da5b_5",
+    "Deg0yx-Da5b_6",
+    "Deg0yx-Da5b_7",
+    "Deg0yx-Da5b_8",
+    "Deg0yx-Da5b_9",
+    "Deg0yx-Da5b_11"
+   ],
+   "source": "Deg0yx-Da5b",
+   "date": "2026-10-15",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-461",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Костюм на флісі з рібаною"
+   },
+   "price": 2250,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "44–46"
+   ],
+   "lead": {
+    "ru": "Тепла тринитка на флісі, яка не береться ковтунцями. Горловина, рукави й низ — з рібани; на штанах фіксатори."
+   },
+   "details": [
+    {
+     "ru": "Модель № 461"
+    },
+    {
+     "ru": "Тринитка п’єньє на флісі + рібана"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DeUyED9jYoj_0",
+      "DeUyED9jYoj_1",
+      "DeUyED9jYoj_4"
+     ]
+    },
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#3b3b3d",
+     "photos": [
+      "DeUyED9jYoj_5",
+      "DeUyED9jYoj_6",
+      "DeUyED9jYoj_8"
+     ]
+    },
+    {
+     "id": "mint",
+     "name": {
+      "ru": "М’ятний"
+     },
+     "hex": "#9cc4b4",
+     "photos": [
+      "DeUyED9jYoj_9",
+      "DeUyED9jYoj_10",
+      "DeUyED9jYoj_12"
+     ]
+    }
+   ],
+   "photos": [
+    "DeUyED9jYoj_0",
+    "DeUyED9jYoj_1",
+    "DeUyED9jYoj_4",
+    "DeUyED9jYoj_5",
+    "DeUyED9jYoj_6",
+    "DeUyED9jYoj_8",
+    "DeUyED9jYoj_9",
+    "DeUyED9jYoj_10",
+    "DeUyED9jYoj_12"
+   ],
+   "source": "DeUyED9jYoj",
+   "date": "2026-10-10",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-056",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Костюм з полар-флісу"
+   },
+   "price": 2350,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Кофта на блискавці з капюшоном і фірмовою нашивкою та штани вільного крою з регуляторами. Двосторонній полар-фліс не кошлатиться і не втрачає колір."
+   },
+   "details": [
+    {
+     "ru": "Модель № 056"
+    },
+    {
+     "ru": "Турецький двосторонній полар-фліс"
+    }
+   ],
+   "colors": [
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#3b3b3d",
+     "photos": [
+      "DeSYjATDBrH_0",
+      "DeSYjATDBrH_1",
+      "DeSYjATDBrH_3"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DeSYjATDBrH_7",
+      "DeSYjATDBrH_8",
+      "DeSYjATDBrH_11"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DeSYjATDBrH_13",
+      "DeSYjATDBrH_12"
+     ]
+    }
+   ],
+   "photos": [
+    "DeSYjATDBrH_0",
+    "DeSYjATDBrH_1",
+    "DeSYjATDBrH_3",
+    "DeSYjATDBrH_7",
+    "DeSYjATDBrH_8",
+    "DeSYjATDBrH_11",
+    "DeSYjATDBrH_13",
+    "DeSYjATDBrH_12"
+   ],
+   "source": "DeSYjATDBrH",
+   "date": "2026-10-09",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-plush-357",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Плюшевий костюм"
+   },
+   "price": 1820,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42/44",
+    "46/48"
+   ],
+   "lead": {
+    "ru": "М’який і теплий: вільний світшот на металевій блискавці з вишитим лого та широкі штани-палаццо з кулісками."
+   },
+   "details": [
+    {
+     "ru": "Модель № 357"
+    },
+    {
+     "ru": "Дабл-фліс"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DdT29P-DaOB_0",
+      "DdT29P-DaOB_1",
+      "DdT29P-DaOB_3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdT29P-DaOB_6",
+      "DdT29P-DaOB_7"
+     ]
+    },
+    {
+     "id": "melange",
+     "name": {
+      "ru": "Меланж"
+     },
+     "hex": "#b9b8b4",
+     "photos": [
+      "DdT29P-DaOB_9",
+      "DdT29P-DaOB_10"
+     ]
+    }
+   ],
+   "photos": [
+    "DdT29P-DaOB_0",
+    "DdT29P-DaOB_1",
+    "DdT29P-DaOB_3",
+    "DdT29P-DaOB_6",
+    "DdT29P-DaOB_7",
+    "DdT29P-DaOB_9",
+    "DdT29P-DaOB_10"
+   ],
+   "source": "DdT29P-DaOB",
+   "date": "2026-09-15",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-velur-102",
+   "cat": "suits",
+   "fabric": "velour",
+   "name": {
+    "ru": "Велюровий костюм"
+   },
+   "price": 1650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Ніжний, м’який і легкий, наче хмаринка: преміальний турецький велюр, подвійний капюшон і штани-палаццо з кулісками."
+   },
+   "details": [
+    {
+     "ru": "Модель № 102"
+    },
+    {
+     "ru": "Велюр, Туреччина"
+    },
+    {
+     "ru": "Кольори: графіт · світло-сірий · шоколад · синій"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DdA8ZOmDc_J_0",
+      "DdA8ZOmDc_J_2",
+      "DdA8ZOmDc_J_4"
+     ]
+    },
+    {
+     "id": "lightgrey",
+     "name": {
+      "ru": "Світло-сірий"
+     },
+     "hex": "#c9c9c7",
+     "photos": [
+      "DdA8ZOmDc_J_5",
+      "DdA8ZOmDc_J_7",
+      "DdA8ZOmDc_J_8"
+     ]
+    },
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Синій"
+     },
+     "hex": "#2e4a8a",
+     "photos": [
+      "DdA8ZOmDc_J_10",
+      "DdA8ZOmDc_J_11",
+      "DdA8ZOmDc_J_13"
+     ]
+    }
+   ],
+   "photos": [
+    "DdA8ZOmDc_J_0",
+    "DdA8ZOmDc_J_2",
+    "DdA8ZOmDc_J_4",
+    "DdA8ZOmDc_J_5",
+    "DdA8ZOmDc_J_7",
+    "DdA8ZOmDc_J_8",
+    "DdA8ZOmDc_J_10",
+    "DdA8ZOmDc_J_11",
+    "DdA8ZOmDc_J_13"
+   ],
+   "source": "DdA8ZOmDc_J",
+   "date": "2026-09-08",
+   "isNew": false
+  },
+  {
+   "slug": "kostium-flis-023",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Костюм фліс"
+   },
+   "price": 2300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Легкі, але дуже теплі костюми з турецького полар-флісу: не кошлатяться, тримають форму і не втрачають колір після прання."
+   },
+   "details": [
+    {
+     "ru": "Модель № 023"
+    },
+    {
+     "ru": "Двосторонній полар-фліс"
+    },
+    {
+     "ru": "Кольори: шоколад · чорний · мокко · світлий беж · барбі · блакитний · вершкове масло"
+    }
+   ],
+   "colors": [
+    {
+     "id": "barbie",
+     "name": {
+      "ru": "Барбі"
+     },
+     "hex": "#e46aa6",
+     "photos": [
+      "DeHVqlqt-aL_f1",
+      "DeHVqlqt-aL_f5"
+     ]
+    },
+    {
+     "id": "lightbeige",
+     "name": {
+      "ru": "Світлий беж"
+     },
+     "hex": "#efe6cf",
+     "photos": [
+      "DeHVqlqt-aL_f3"
+     ]
+    },
+    {
+     "id": "mocha",
+     "name": {
+      "ru": "Мокко"
+     },
+     "hex": "#8a6e5c",
+     "photos": [
+      "DeHVqlqt-aL_f4",
+      "DeHVqlqt-aL_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeHVqlqt-aL_f1",
+    "DeHVqlqt-aL_f5",
+    "DeHVqlqt-aL_f3",
+    "DeHVqlqt-aL_f4",
+    "DeHVqlqt-aL_f8"
+   ],
+   "source": "DeHVqlqt-aL",
+   "date": "2026-10-05",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-viazanyi-633",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "В’язаний комплект"
+   },
+   "price": 2500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Елегантний, затишний і дуже жіночний в’язаний комплект для витончених повсякденних образів у холодну пору."
+   },
+   "details": [
+    {
+     "ru": "Модель № 633"
+    },
+    {
+     "ru": "50% віскоза, 22% поліамід, 28% PBT"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "Dc3YUCgjYd8_0",
+      "Dc3YUCgjYd8_1",
+      "Dc3YUCgjYd8_2"
+     ]
+    },
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "Dc8li5oNVcF_f4",
+      "Dc8li5oNVcF_f5"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#8e8e8e",
+     "photos": [
+      "Dc8li5oNVcF_f6"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dc8li5oNVcF_f8",
+      "Dc8li5oNVcF_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc3YUCgjYd8_0",
+    "Dc3YUCgjYd8_1",
+    "Dc3YUCgjYd8_2",
+    "Dc8li5oNVcF_f4",
+    "Dc8li5oNVcF_f5",
+    "Dc8li5oNVcF_f6",
+    "Dc8li5oNVcF_f8",
+    "Dc8li5oNVcF_f9"
+   ],
+   "source": "Dc8li5oNVcF",
+   "date": "2026-09-06",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-mokher",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Светр з мохером"
+   },
+   "price": 2190,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Дуже м’який і теплий — справді зігріває в морози. Рукави можна підкочувати або носити подовженими. Не кошлатиметься роками."
+   },
+   "details": [
+    {
+     "ru": "40% вовна, 10% мохер, 50% акрил"
+    },
+    {
+     "ru": "Довжина 69 · ширина по грудях 68 · рукав від шва 52 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Темно-синій"
+     },
+     "hex": "#1d2640",
+     "photos": [
+      "DgwaWydNi_P_f1",
+      "DgwaWydNi_P_f4",
+      "DgwaWydNi_P_f9",
+      "DgwaWydNi_P_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DgwaWydNi_P_f1",
+    "DgwaWydNi_P_f4",
+    "DgwaWydNi_P_f9",
+    "DgwaWydNi_P_f7"
+   ],
+   "source": "DgwaWydNi_P",
+   "date": "2026-12-10",
+   "isNew": true
+  },
+  {
+   "slug": "kardygan-argyle",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кардиган з принтом Argyle"
+   },
+   "price": 1460,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Кардиган на блискавці з геометричним принтом Argyle: об’ємний силует, контрастний комір і манжети."
+   },
+   "details": [
+    {
+     "ru": "Модель № 52601"
+    },
+    {
+     "ru": "Трикотаж"
+    },
+    {
+     "ru": "Довжина 60 см · рукав 60 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Синій"
+     },
+     "hex": "#1d2640",
+     "photos": [
+      "Dge0Re7Nzv4_f1",
+      "Dge0Re7Nzv4_f6",
+      "Dge0Re7Nzv4_f9",
+      "Dge0Re7Nzv4_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dge0Re7Nzv4_f1",
+    "Dge0Re7Nzv4_f6",
+    "Dge0Re7Nzv4_f9",
+    "Dge0Re7Nzv4_f2"
+   ],
+   "source": "Dge0Re7Nzv4",
+   "date": "2026-12-03",
+   "isNew": true
+  },
+  {
+   "slug": "kofta-2153",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Вкорочена кофта на блискавці"
+   },
+   "price": 1750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний (ПОГ 46+)"
+   ],
+   "lead": {
+    "ru": "Кофта на блискавці з в’язаного трикотажу з косами. Вкорочений крій підкреслює фігуру."
+   },
+   "details": [
+    {
+     "ru": "Модель № 2153"
+    },
+    {
+     "ru": "Довжина 60 см · рукав 60 см"
+    },
+    {
+     "ru": "Кольори: беж · молоко · рожевий · бордо · чорний · графіт · шоколад · синій · зелений"
+    }
+   ],
+   "colors": [
+    {
+     "id": "green",
+     "name": {
+      "ru": "Зелений"
+     },
+     "hex": "#2f4a3a",
+     "photos": [
+      "DgSJKsgDXZL_0",
+      "DgSJKsgDXZL_2",
+      "DgSJKsgDXZL_4"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Беж"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "DdT33tMDf76_0",
+      "DdT33tMDf76_1",
+      "DdT33tMDf76_3",
+      "DdT33tMDf76_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DgSJKsgDXZL_0",
+    "DgSJKsgDXZL_2",
+    "DgSJKsgDXZL_4",
+    "DdT33tMDf76_0",
+    "DdT33tMDf76_1",
+    "DdT33tMDf76_3",
+    "DdT33tMDf76_5"
+   ],
+   "source": "DgSJKsgDXZL",
+   "date": "2026-11-28",
+   "isNew": true
+  },
+  {
+   "slug": "dzhemper-168",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Джемпер на двосторонній блискавці"
+   },
+   "price": 1650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Стильна база на кожен день: високий комір-стійка і двостороння блискавка, щоб змінювати посадку. Виглядає дорого, мінімалістично й пасує до всього."
+   },
+   "details": [
+    {
+     "ru": "Модель № 168"
+    },
+    {
+     "ru": "В’язка відмінної якості, Туреччина"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DeJlRVPjTJ6_0",
+      "DeJlRVPjTJ6_1",
+      "DeJlRVPjTJ6_3"
+     ]
+    },
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Темно-синій"
+     },
+     "hex": "#1d2640",
+     "photos": [
+      "DeJlRVPjTJ6_4",
+      "DeJlRVPjTJ6_5",
+      "DeJlRVPjTJ6_7"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DeJlRVPjTJ6_10",
+      "DeJlRVPjTJ6_11",
+      "DeJlRVPjTJ6_12"
+     ]
+    }
+   ],
+   "photos": [
+    "DeJlRVPjTJ6_0",
+    "DeJlRVPjTJ6_1",
+    "DeJlRVPjTJ6_3",
+    "DeJlRVPjTJ6_4",
+    "DeJlRVPjTJ6_5",
+    "DeJlRVPjTJ6_7",
+    "DeJlRVPjTJ6_10",
+    "DeJlRVPjTJ6_11",
+    "DeJlRVPjTJ6_12"
+   ],
+   "source": "DeJlRVPjTJ6",
+   "date": "2026-10-06",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-26222",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кофта на блискавці з коміром"
+   },
+   "price": 1650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–48"
+   ],
+   "lead": {
+    "ru": "Яскрава, стильна й динамічна модель, яка додасть соковитих акцентів у гардероб."
+   },
+   "details": [
+    {
+     "ru": "Модель № 26222"
+    },
+    {
+     "ru": "Довжина 55 · ОГ 104 · рукав 73 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DecLVSUDXV8_0",
+      "DecLVSUDXV8_2",
+      "DecLVSUDXV8_3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DecLVSUDXV8_5",
+      "DecLVSUDXV8_6"
+     ]
+    },
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "DecLVSUDXV8_8",
+      "DecLVSUDXV8_9",
+      "DecLVSUDXV8_10"
+     ]
+    }
+   ],
+   "photos": [
+    "DecLVSUDXV8_0",
+    "DecLVSUDXV8_2",
+    "DecLVSUDXV8_3",
+    "DecLVSUDXV8_5",
+    "DecLVSUDXV8_6",
+    "DecLVSUDXV8_8",
+    "DecLVSUDXV8_9",
+    "DecLVSUDXV8_10"
+   ],
+   "source": "DecLVSUDXV8",
+   "date": "2026-10-13",
+   "isNew": false
+  },
+  {
+   "slug": "svetr-358",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Светр з високою горловиною"
+   },
+   "price": 1690,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "М’який, теплий і неймовірно комфортний — ідеальна база для осінніх образів."
+   },
+   "details": [
+    {
+     "ru": "Модель № 358"
+    },
+    {
+     "ru": "70% акрил, 20% поліестер"
+    },
+    {
+     "ru": "Кольори: беж · сірий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#8e8e8e",
+     "photos": [
+      "DdYQmAYtyTk_f0",
+      "DdYQmAYtyTk_f2",
+      "DdYQmAYtyTk_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DdYQmAYtyTk_f0",
+    "DdYQmAYtyTk_f2",
+    "DdYQmAYtyTk_f9"
+   ],
+   "source": "DdYQmAYtyTk",
+   "date": "2026-09-17",
+   "isNew": false
+  },
+  {
+   "slug": "kofta-baska",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кофта з баскою"
+   },
+   "price": 1750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "В’язана кофта в рубчик на ґудзиках із баскою — нотка елегантності у вашому гардеробі."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DdCaCucDdlb_1",
+      "DdCaCucDdlb_0",
+      "DdCaCucDdlb_2",
+      "DdCaCucDdlb_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DdCaCucDdlb_1",
+    "DdCaCucDdlb_0",
+    "DdCaCucDdlb_2",
+    "DdCaCucDdlb_3"
+   ],
+   "source": "DdCaCucDdlb",
+   "date": "2026-09-08",
+   "isNew": false
+  },
+  {
+   "slug": "hudi-nyc",
+   "cat": "knit",
+   "fabric": "knit",
+   "name": {
+    "ru": "В’язане худі NYC"
+   },
+   "price": 1860,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Тепле худі з м’якої пряжі: вільний крій, капюшон, спущене плече й еластичні манжети. Напис на грудях — міський настрій."
+   },
+   "details": [
+    {
+     "ru": "Вовна-акрил"
+    },
+    {
+     "ru": "Кольори: чорний · темно-сірий · бордо · беж"
+    }
+   ],
+   "colors": [
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "Dcvx6RMNef5_f0",
+      "Dcvx6RMNef5_f4",
+      "Dcvx6RMNef5_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcvx6RMNef5_f0",
+    "Dcvx6RMNef5_f4",
+    "Dcvx6RMNef5_f9"
+   ],
+   "source": "Dcvx6RMNef5",
+   "date": "2026-09-01",
+   "isNew": false
+  },
+  {
+   "slug": "hudi-z-sumkoiu",
+   "cat": "knit",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Худі з сумкою"
+   },
+   "price": 1450,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Універсальний"
+   ],
+   "lead": {
+    "ru": "Худі з барашка букле на блискавці — у комплекті сумка з тієї ж тканини."
+   },
+   "details": [
+    {
+     "ru": "Модель № 8102"
+    },
+    {
+     "ru": "Барашок букле"
+    },
+    {
+     "ru": "Сумка в комплекті"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молоко"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DfXpSVtDVno_0",
+      "DfXpSVtDVno_1",
+      "DfXpSVtDVno_11"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Беж"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "DfXpSVtDVno_3",
+      "DfXpSVtDVno_2",
+      "DfXpSVtDVno_4"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfXpSVtDVno_6",
+      "DfXpSVtDVno_5",
+      "DfXpSVtDVno_7"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfXpSVtDVno_8",
+      "DfXpSVtDVno_9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfXpSVtDVno_0",
+    "DfXpSVtDVno_1",
+    "DfXpSVtDVno_11",
+    "DfXpSVtDVno_3",
+    "DfXpSVtDVno_2",
+    "DfXpSVtDVno_4",
+    "DfXpSVtDVno_6",
+    "DfXpSVtDVno_5",
+    "DfXpSVtDVno_7",
+    "DfXpSVtDVno_8",
+    "DfXpSVtDVno_9"
+   ],
+   "source": "DfXpSVtDVno",
+   "date": "2026-11-05",
+   "isNew": false
+  },
+  {
+   "slug": "fliska-629",
+   "cat": "knit",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Фліска на кулісці"
+   },
+   "price": 1060,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46"
+   ],
+   "lead": {
+    "ru": "Флісова зіпка, яку захочеться носити щодня: комір-стійка, блискавка в тон, резинки на рукавах і куліска по низу з якісною фурнітурою. Акуратна вишивка на грудях."
+   },
+   "details": [
+    {
+     "ru": "Модель № 629"
+    },
+    {
+     "ru": "Щільний турецький фліс преміум-якості"
+    }
+   ],
+   "colors": [
+    {
+     "id": "cherry",
+     "name": {
+      "ru": "Вишневий"
+     },
+     "hex": "#6e1427",
+     "photos": [
+      "DfcyFRAjSDu_7",
+      "DfcyFRAjSDu_1"
+     ]
+    },
+    {
+     "id": "cream",
+     "name": {
+      "ru": "Кремовий"
+     },
+     "hex": "#efe6cf",
+     "photos": [
+      "DfcyFRAjSDu_2",
+      "DfcyFRAjSDu_10"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfcyFRAjSDu_3",
+      "DfcyFRAjSDu_4"
+     ]
+    },
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#3b3b3d",
+     "photos": [
+      "DfcyFRAjSDu_6"
+     ]
+    }
+   ],
+   "photos": [
+    "DfcyFRAjSDu_7",
+    "DfcyFRAjSDu_1",
+    "DfcyFRAjSDu_2",
+    "DfcyFRAjSDu_10",
+    "DfcyFRAjSDu_3",
+    "DfcyFRAjSDu_4",
+    "DfcyFRAjSDu_6"
+   ],
+   "source": "DfcyFRAjSDu",
+   "date": "2026-11-07",
+   "isNew": false
+  },
+  {
+   "slug": "fliska-055",
+   "cat": "knit",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Флісова кофта на блискавці"
+   },
+   "price": 950,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Та сама затишна фліска, яку не захочеться знімати: вільний oversize-крій, високий комір, зручна блискавка й еластичні манжети."
+   },
+   "details": [
+    {
+     "ru": "Модель № 055"
+    },
+    {
+     "ru": "Фліс преміум-якості"
+    },
+    {
+     "ru": "Кольори: шоколад · червоний · барбі · масло · чорний · графіт · мокко"
+    }
+   ],
+   "colors": [
+    {
+     "id": "butter",
+     "name": {
+      "ru": "Масло"
+     },
+     "hex": "#efe6cf",
+     "photos": [
+      "De3UwsJDZ-y_0",
+      "De3UwsJDZ-y_1",
+      "De3UwsJDZ-y_2"
+     ]
+    },
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#b3121b",
+     "photos": [
+      "De3UwsJDZ-y_5",
+      "De3UwsJDZ-y_6",
+      "De3UwsJDZ-y_7"
+     ]
+    },
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#3b3b3d",
+     "photos": [
+      "De3UwsJDZ-y_8",
+      "De3UwsJDZ-y_10",
+      "De3UwsJDZ-y_11"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "De3UwsJDZ-y_13",
+      "De3UwsJDZ-y_12"
+     ]
+    }
+   ],
+   "photos": [
+    "De3UwsJDZ-y_0",
+    "De3UwsJDZ-y_1",
+    "De3UwsJDZ-y_2",
+    "De3UwsJDZ-y_5",
+    "De3UwsJDZ-y_6",
+    "De3UwsJDZ-y_7",
+    "De3UwsJDZ-y_8",
+    "De3UwsJDZ-y_10",
+    "De3UwsJDZ-y_11",
+    "De3UwsJDZ-y_13",
+    "De3UwsJDZ-y_12"
+   ],
+   "source": "De3UwsJDZ-y",
+   "date": "2026-10-24",
+   "isNew": false
+  },
+  {
+   "slug": "fliska-453",
+   "cat": "knit",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Фліска з кулісою на талії"
+   },
+   "price": 850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–46",
+    "48–50"
+   ],
+   "lead": {
+    "ru": "Двосторонній полар-фліс: тепло, затишно і красиво. Куліска підкреслює талію, високий комір на блискавці."
+   },
+   "details": [
+    {
+     "ru": "Модель № 453"
+    },
+    {
+     "ru": "Полар-фліс двосторонній"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "Dewp51ftzUH_f0",
+      "Dewp51ftzUH_f1"
+     ]
+    },
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "Dewp51ftzUH_f4"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Dewp51ftzUH_f6"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#e9b7c6",
+     "photos": [
+      "Dewp51ftzUH_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dewp51ftzUH_f0",
+    "Dewp51ftzUH_f1",
+    "Dewp51ftzUH_f4",
+    "Dewp51ftzUH_f6",
+    "Dewp51ftzUH_f8"
+   ],
+   "source": "Dewp51ftzUH",
+   "date": "2026-10-21",
+   "isNew": false
+  },
+  {
+   "slug": "flisovyi-bomber",
+   "cat": "knit",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Флісовий бомбер з принтом"
+   },
+   "price": 2150,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–48"
+   ],
+   "lead": {
+    "ru": "Одягнули — і миттєво з’являється відчуття тепла та затишку. Виглядає дуже стильно."
+   },
+   "details": [
+    {
+     "ru": "Модель № 2239"
+    },
+    {
+     "ru": "70% бавовна, 30% поліестер, виробник — Туреччина"
+    },
+    {
+     "ru": "Довжина 68 · обхват грудей 114 · рукав від шва 55 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "print",
+     "name": {
+      "ru": "Чорно-білий принт"
+     },
+     "hex": "#141414",
+     "photos": [
+      "De-HNiXDVPA_0",
+      "De-HNiXDVPA_3",
+      "De-HNiXDVPA_6",
+      "De-HNiXDVPA_9"
+     ]
+    }
+   ],
+   "photos": [
+    "De-HNiXDVPA_0",
+    "De-HNiXDVPA_3",
+    "De-HNiXDVPA_6",
+    "De-HNiXDVPA_9"
+   ],
+   "source": "De-HNiXDVPA",
+   "date": "2026-10-26",
+   "isNew": false
+  },
+  {
+   "slug": "svitshot-khutro-5004",
+   "cat": "knit",
+   "fabric": "fur",
+   "name": {
+    "ru": "Світшот зі штучного хутра"
+   },
+   "price": 2200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–48"
+   ],
+   "lead": {
+    "ru": "Світшот вільного крою зі штучного хутра на флісі: спущене плече, бічні кишені, блискавка спереду."
+   },
+   "details": [
+    {
+     "ru": "Модель № 5004"
+    },
+    {
+     "ru": "Штучне хутро на флісі"
+    },
+    {
+     "ru": "Довжина 69 · ОГ 112 · рукав від шиї 74 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "print",
+     "name": {
+      "ru": "Принт"
+     },
+     "hex": "#ece4d6",
+     "photos": [
+      "DdE85mHjUDX_0",
+      "DdE85mHjUDX_2",
+      "DdE85mHjUDX_6",
+      "DdE85mHjUDX_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DdE85mHjUDX_0",
+    "DdE85mHjUDX_2",
+    "DdE85mHjUDX_6",
+    "DdE85mHjUDX_7"
+   ],
+   "source": "DdE85mHjUDX",
+   "date": "2026-09-09",
+   "isNew": false
+  },
+  {
+   "slug": "sorochka-flanel-123",
+   "cat": "basics",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Фланелева сорочка в клітинку"
+   },
+   "price": 1530,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Oversize 42–48"
+   ],
+   "lead": {
+    "ru": "Тепла фланель з легким начосом у благородну клітинку — абсолютний фаворит осінньо-зимового гардероба."
+   },
+   "details": [
+    {
+     "ru": "Модель № 123"
+    },
+    {
+     "ru": "Фланель тепла з легким начосом"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DfccTkLjSfd_0",
+      "DfccTkLjSfd_1",
+      "DfccTkLjSfd_2",
+      "DfccTkLjSfd_3"
+     ]
+    },
+    {
+     "id": "blackbrown",
+     "name": {
+      "ru": "Чорний / коричневий"
+     },
+     "hex": "#2e1c16",
+     "photos": [
+      "DfccTkLjSfd_4",
+      "DfccTkLjSfd_5",
+      "DfccTkLjSfd_7"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "DfccTkLjSfd_8",
+      "DfccTkLjSfd_9"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfccTkLjSfd_10",
+      "DfccTkLjSfd_12",
+      "DfccTkLjSfd_13"
+     ]
+    }
+   ],
+   "photos": [
+    "DfccTkLjSfd_0",
+    "DfccTkLjSfd_1",
+    "DfccTkLjSfd_2",
+    "DfccTkLjSfd_3",
+    "DfccTkLjSfd_4",
+    "DfccTkLjSfd_5",
+    "DfccTkLjSfd_7",
+    "DfccTkLjSfd_8",
+    "DfccTkLjSfd_9",
+    "DfccTkLjSfd_10",
+    "DfccTkLjSfd_12",
+    "DfccTkLjSfd_13"
+   ],
+   "source": "DfccTkLjSfd",
+   "date": "2026-11-07",
+   "isNew": false
+  },
+  {
+   "slug": "sorochka-kartata-135",
+   "cat": "basics",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Картата сорочка"
+   },
+   "price": 1580,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "Must have цієї осені — картата сорочка у трендовому відтінку."
+   },
+   "details": [
+    {
+     "ru": "Модель № 135"
+    },
+    {
+     "ru": "80% бавовна, 20% поліестер"
+    }
+   ],
+   "colors": [
+    {
+     "id": "plaid",
+     "name": {
+      "ru": "Як на фото"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "Dd9IQiRDcg5_0",
+      "Dd9IQiRDcg5_1",
+      "Dd9IQiRDcg5_3",
+      "Dd9IQiRDcg5_5"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd9IQiRDcg5_0",
+    "Dd9IQiRDcg5_1",
+    "Dd9IQiRDcg5_3",
+    "Dd9IQiRDcg5_5"
+   ],
+   "source": "Dd9IQiRDcg5",
+   "date": "2026-10-01",
+   "isNew": false
+  },
+  {
+   "slug": "shtany-ekoshkira-058",
+   "cat": "basics",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Штани з екошкіри"
+   },
+   "price": 1350,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Екошкіра з фактурним тисненням і делікатним глянцевим блиском. Висока посадка підкреслює талію, вільний крій — трендовий силует."
+   },
+   "details": [
+    {
+     "ru": "Модель № 058"
+    },
+    {
+     "ru": "Екошкіра з тисненням"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DeroDuwjRZz_0",
+      "DeroDuwjRZz_1",
+      "DeroDuwjRZz_3"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DeroDuwjRZz_5",
+      "DeroDuwjRZz_6",
+      "DeroDuwjRZz_8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeroDuwjRZz_0",
+    "DeroDuwjRZz_1",
+    "DeroDuwjRZz_3",
+    "DeroDuwjRZz_5",
+    "DeroDuwjRZz_6",
+    "DeroDuwjRZz_8"
+   ],
+   "source": "DeroDuwjRZz",
+   "date": "2026-10-19",
+   "isNew": false
+  },
+  {
+   "slug": "shorty-ekoshkira-115",
+   "cat": "basics",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Шкіряні шорти"
+   },
+   "price": 1490,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "46–48"
+   ],
+   "lead": {
+    "ru": "Преміальна текстура, ідеальна посадка і глибокий колір — затишний, але сміливий осінній вайб."
+   },
+   "details": [
+    {
+     "ru": "Модель № 115"
+    },
+    {
+     "ru": "Екошкіра на замшевій основі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdiliaTjUeK_0",
+      "DdiliaTjUeK_2",
+      "DdiliaTjUeK_4"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DdiliaTjUeK_6",
+      "DdiliaTjUeK_7",
+      "DdiliaTjUeK_11"
+     ]
+    }
+   ],
+   "photos": [
+    "DdiliaTjUeK_0",
+    "DdiliaTjUeK_2",
+    "DdiliaTjUeK_4",
+    "DdiliaTjUeK_6",
+    "DdiliaTjUeK_7",
+    "DdiliaTjUeK_11"
+   ],
+   "source": "DdiliaTjUeK",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "spidnytsia-piton-028",
+   "cat": "basics",
+   "fabric": "ecoleather",
+   "name": {
+    "ru": "Спідниця-шорти під пітона"
+   },
+   "price": 1100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "42–44",
+    "44–46"
+   ],
+   "lead": {
+    "ru": "Ефектна спідниця-шорти з фактурою шкіри пітона — у класичному чорному і трендовому шоколадному."
+   },
+   "details": [
+    {
+     "ru": "Модель № 028"
+    },
+    {
+     "ru": "Кожзам з фактурою пітона на підкладці"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DflxxVYjZ1B_0",
+      "DflxxVYjZ1B_2"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DflxxVYjZ1B_1",
+      "DflxxVYjZ1B_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DflxxVYjZ1B_0",
+    "DflxxVYjZ1B_2",
+    "DflxxVYjZ1B_1",
+    "DflxxVYjZ1B_3"
+   ],
+   "source": "DflxxVYjZ1B",
+   "date": "2026-11-11",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-99899",
+   "cat": "basics",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Джинси з високою посадкою"
+   },
+   "price": 1650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "34",
+    "36",
+    "38",
+    "40"
+   ],
+   "lead": {
+    "ru": "Елегантна і водночас трендова модель, яка підкреслює талію й візуально подовжує ноги."
+   },
+   "details": [
+    {
+     "ru": "Модель № 99899"
+    },
+    {
+     "ru": "98% бавовна, 2% еластан (тягнеться 1–2 см)"
+    },
+    {
+     "ru": "34: ПОТ 31, ПОС 43 · 36: 32 / 45 · 38: 33 / 47 · 40: 35 / 50"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Блакитний денім"
+     },
+     "hex": "#b9cfe6",
+     "photos": [
+      "Delld0WDa-y_0",
+      "Delld0WDa-y_1",
+      "Delld0WDa-y_2",
+      "Delld0WDa-y_4"
+     ]
+    }
+   ],
+   "photos": [
+    "Delld0WDa-y_0",
+    "Delld0WDa-y_1",
+    "Delld0WDa-y_2",
+    "Delld0WDa-y_4"
+   ],
+   "source": "Delld0WDa-y",
+   "date": "2026-10-17",
+   "isNew": false
+  },
+  {
+   "slug": "bodi-129",
+   "cat": "basics",
+   "fabric": "velvet",
+   "name": {
+    "ru": "Утягуюче боді"
+   },
+   "price": 1590,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "lead": {
+    "ru": "Трендове екстра-утягуюче боді — база під джинси, шорти та жакети."
+   },
+   "details": [
+    {
+     "ru": "Модель № 129"
+    },
+    {
+     "ru": "Поліестер"
+    },
+    {
+     "ru": "Кольори: шоколад · чорний · беж"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdeVFI9Dd6Q_0",
+      "DdeVFI9Dd6Q_1",
+      "DdeVFI9Dd6Q_4",
+      "DdeVFI9Dd6Q_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DdeVFI9Dd6Q_0",
+    "DdeVFI9Dd6Q_1",
+    "DdeVFI9Dd6Q_4",
+    "DdeVFI9Dd6Q_5"
+   ],
+   "source": "DdeVFI9Dd6Q",
+   "date": "2026-09-19",
+   "isNew": false
+  },
+  {
+   "slug": "bodi-black-lace",
+   "cat": "basics",
+   "fabric": "sequin",
+   "name": {
+    "ru": "Боді «Black Lace»"
+   },
+   "price": 910,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Боді, яке не потребує жодних доповнень: контрастна вишивка, витончений виріз і посадка, що підкреслює лінії тіла."
+   },
+   "details": [
+    {
+     "ru": "Модель № SA2169"
+    },
+    {
+     "ru": "S: груди 85–89, стегна 86–95"
+    },
+    {
+     "ru": "M: груди 89–93, стегна 93–99"
+    },
+    {
+     "ru": "L: груди 94–98, стегна 98–105"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DejYL9YtS-R_f1",
+      "DejYL9YtS-R_f3",
+      "DejYL9YtS-R_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DejYL9YtS-R_f1",
+    "DejYL9YtS-R_f3",
+    "DejYL9YtS-R_f8"
+   ],
+   "source": "DejYL9YtS-R",
+   "date": "2026-10-16",
+   "isNew": false
+  },
+  {
+   "slug": "kombinezon-137",
+   "cat": "basics",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Термо-комбінезон"
+   },
+   "price": 1750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS–S",
+    "M–L",
+    "XL–2XL"
+   ],
+   "lead": {
+    "ru": "Комбінезон, який сміливо можна назвати термо: якісна тканина з начосом."
+   },
+   "details": [
+    {
+     "ru": "Модель № 137"
+    },
+    {
+     "ru": "Мікродайвінг на флісі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdoH1sEDVxd_1",
+      "DdoH1sEDVxd_4",
+      "DdoH1sEDVxd_5",
+      "DdoH1sEDVxd_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DdoH1sEDVxd_1",
+    "DdoH1sEDVxd_4",
+    "DdoH1sEDVxd_5",
+    "DdoH1sEDVxd_3"
+   ],
+   "source": "DdoH1sEDVxd",
+   "date": "2026-09-23",
+   "isNew": false
+  },
+  {
+   "slug": "choboty-zhokei-11264",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Чоботи-жокейки вільного взування"
+   },
+   "price": 3550,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "lead": {
+    "ru": "Натуральна шкіра (наплак), всередині — італійська байка по всій довжині. Виробництво — Україна."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11264"
+    },
+    {
+     "ru": "Висота від п’яти 40 см"
+    },
+    {
+     "ru": "Підошва 1 см, позаду 2,5 см"
+    },
+    {
+     "ru": "36 = 23,5 · 37 = 24 · 38 = 24,5 · 39 = 25,5 · 40 = 26 см"
+    },
+    {
+     "ru": "Відсутній розмір — під замовлення"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний лак"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Ddlofe7DWCj_0",
+      "Ddlofe7DWCj_1",
+      "Ddlofe7DWCj_4",
+      "Ddlofe7DWCj_6",
+      "DhAR9cCNvWm_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddlofe7DWCj_0",
+    "Ddlofe7DWCj_1",
+    "Ddlofe7DWCj_4",
+    "Ddlofe7DWCj_6",
+    "DhAR9cCNvWm_f3"
+   ],
+   "source": "Ddlofe7DWCj",
+   "date": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "slug": "choboty-12451",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Чоботи з фурнітурою"
+   },
+   "price": 4200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Шкіра гарно тримає форму, стильний дизайн. Осінь — з байкою, зима — з хутром до кісточки."
+   },
+   "details": [
+    {
+     "ru": "Модель № 12451 / 12453"
+    },
+    {
+     "ru": "Натуральна шкіра"
+    },
+    {
+     "ru": "12451 — осінь (байка) · 12453 — зима (хутро до кісточки)"
+    },
+    {
+     "ru": "Висота від п’яти 40 см"
+    },
+    {
+     "ru": "36 — 23,5 см … 41 — 26 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dgry5UgMcJZ_f1",
+      "Dgry5UgMcJZ_f5",
+      "Dgry5UgMcJZ_f9",
+      "Dgry5UgMcJZ_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgry5UgMcJZ_f1",
+    "Dgry5UgMcJZ_f5",
+    "Dgry5UgMcJZ_f9",
+    "Dgry5UgMcJZ_f3"
+   ],
+   "source": "Dgry5UgMcJZ",
+   "date": "2026-12-08",
+   "isNew": true
+  },
+  {
+   "slug": "choboty-12428",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Чоботи-хіт зі сріблястою фурнітурою"
+   },
+   "price": 4200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Чоботи, які вже стали хітом: натуральна шкіра, срібляста фурнітура і дуже красива підошва."
+   },
+   "details": [
+    {
+     "ru": "Модель № 12428 / 12429"
+    },
+    {
+     "ru": "12428 — демі (байка) · 12429 — зима (хутро до кісточки)"
+    },
+    {
+     "ru": "36 — 23,5 см … 41 — 26 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgCthZWMut2_f0",
+      "DgCthZWMut2_f3",
+      "DgCthZWMut2_f4",
+      "DgCthZWMut2_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DgCthZWMut2_f0",
+    "DgCthZWMut2_f3",
+    "DgCthZWMut2_f4",
+    "DgCthZWMut2_f8"
+   ],
+   "source": "DgCthZWMut2",
+   "date": "2026-11-22",
+   "isNew": true
+  },
+  {
+   "slug": "uggi-11633",
+   "cat": "shoes",
+   "fabric": "suede",
+   "name": {
+    "ru": "Уггі"
+   },
+   "price": 1650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Натуральна вовна зовні, еко-хутро всередині — тепло на всю зиму."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11633"
+    },
+    {
+     "ru": "Натуральна вовна, всередині еко-хутро"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Пісочний"
+     },
+     "hex": "#b08a64",
+     "photos": [
+      "DfXIo0GDZDa_0",
+      "DfXIo0GDZDa_2",
+      "DfXIo0GDZDa_3",
+      "DfXIo0GDZDa_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DfXIo0GDZDa_0",
+    "DfXIo0GDZDa_2",
+    "DfXIo0GDZDa_3",
+    "DfXIo0GDZDa_7"
+   ],
+   "source": "DfXIo0GDZDa",
+   "date": "2026-11-05",
+   "isNew": false
+  },
+  {
+   "slug": "choboty-11313",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Жокейські чоботи демісезонні"
+   },
+   "price": 3600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "lead": {
+    "ru": "Демісезонні жокейські чоботи вільного взування з натуральної шкіри, всередині — італійська байка. Фурнітура знімна."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11313"
+    },
+    {
+     "ru": "Натуральна шкіра (наплак)"
+    },
+    {
+     "ru": "Висота від п’яти 40 см"
+    },
+    {
+     "ru": "Виробництво — Україна"
+    },
+    {
+     "ru": "Кольори: чорний · шоколад · глянець · замша"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний глянець"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DfUF2GQjc7N_0",
+      "DfUF2GQjc7N_1",
+      "DfUF2GQjc7N_3",
+      "DfUF2GQjc7N_4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfUF2GQjc7N_0",
+    "DfUF2GQjc7N_1",
+    "DfUF2GQjc7N_3",
+    "DfUF2GQjc7N_4"
+   ],
+   "source": "DfUF2GQjc7N",
+   "date": "2026-11-04",
+   "isNew": false
+  },
+  {
+   "slug": "choboty-katrin",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Чоботи «Katrin» єврозима"
+   },
+   "price": 3450,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "lead": {
+    "ru": "Натуральна шкіра (наплак), всередині — легке хутро до щиколотки і штучна шкіра по всій довжині."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11621 / 11622"
+    },
+    {
+     "ru": "Висота від п’яти 39 см"
+    },
+    {
+     "ru": "Підошва 1 см, позаду 2,5 см"
+    },
+    {
+     "ru": "11621 — чорний · 11622 — коричневий, шоколад"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dev0bYqjWLz_0",
+      "Dev0bYqjWLz_1",
+      "Dev0bYqjWLz_3",
+      "Dev0bYqjWLz_4"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "De_gO2Ytpe-_f0",
+      "De_gO2Ytpe-_f4",
+      "De_gO2Ytpe-_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dev0bYqjWLz_0",
+    "Dev0bYqjWLz_1",
+    "Dev0bYqjWLz_3",
+    "Dev0bYqjWLz_4",
+    "De_gO2Ytpe-_f0",
+    "De_gO2Ytpe-_f4",
+    "De_gO2Ytpe-_f8"
+   ],
+   "source": "Dev0bYqjWLz",
+   "date": "2026-10-27",
+   "isNew": false
+  },
+  {
+   "slug": "choboty-zhokei-11737",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Жокейські чоботи з цупкої шкіри"
+   },
+   "price": 3500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Нереально стильні жокейські чоботи з натуральної цупкої шкіри: підошва з термогуми й каучуку, всередині — байка по всій висоті."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11737–11764"
+    },
+    {
+     "ru": "Висота 49 см"
+    },
+    {
+     "ru": "11737 шоколад · 11738 чорний — демі"
+    },
+    {
+     "ru": "11763 чорний · 11764 шоколад — зима"
+    },
+    {
+     "ru": "Виробник — Україна"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Det7jhVNlyr_f0",
+      "Det7jhVNlyr_f8",
+      "Det7jhVNlyr_f4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Det7jhVNlyr_f9",
+      "Det7jhVNlyr_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Det7jhVNlyr_f0",
+    "Det7jhVNlyr_f8",
+    "Det7jhVNlyr_f4",
+    "Det7jhVNlyr_f9",
+    "Det7jhVNlyr_f3"
+   ],
+   "source": "Det7jhVNlyr",
+   "date": "2026-10-20",
+   "isNew": false
+  },
+  {
+   "slug": "choboty-pidbor-11292",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Чоботи на підборі"
+   },
+   "price": 4700,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Трендові чоботи без блискавки з італійської шкіри, всередині — м’який італійський фліс. Анатомічний носок, матовий підбор 6 см."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11292"
+    },
+    {
+     "ru": "Натуральна шкіра, Італія"
+    },
+    {
+     "ru": "Висота від п’яти 43 см · підбор 6 см"
+    },
+    {
+     "ru": "Виробництво — Україна"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DdltYC4tsR7_f5",
+      "DdltYC4tsR7_f6",
+      "DdltYC4tsR7_f9",
+      "DdltYC4tsR7_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DdltYC4tsR7_f5",
+    "DdltYC4tsR7_f6",
+    "DdltYC4tsR7_f9",
+    "DdltYC4tsR7_f1"
+   ],
+   "source": "DdltYC4tsR7",
+   "date": "2026-09-22",
+   "isNew": false
+  },
+  {
+   "slug": "botfordy-zamsha",
+   "cat": "shoes",
+   "fabric": "suede",
+   "name": {
+    "ru": "Замшеві чоботи AW26/27"
+   },
+   "price": 4450,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Розкішні чоботи з нової колекції з натуральної італійської замші: об’єм верху регулюється затяжкою, підбор 6 см."
+   },
+   "details": [
+    {
+     "ru": "Модель № 12338–12341"
+    },
+    {
+     "ru": "Натуральна італійська замша, всередині італійська байка"
+    },
+    {
+     "ru": "12338 беж · 12340 мокко · 12341 шоколад"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#2e1c16",
+     "photos": [
+      "DdjR-63jVUJ_2",
+      "DdjR-63jVUJ_4",
+      "DdjR-63jVUJ_6",
+      "DdjR-63jVUJ_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdjR-63jVUJ_2",
+    "DdjR-63jVUJ_4",
+    "DdjR-63jVUJ_6",
+    "DdjR-63jVUJ_0"
+   ],
+   "source": "DdjR-63jVUJ",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "botylony-11275",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Ботильйони під рептилію"
+   },
+   "price": 4800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "lead": {
+    "ru": "Демісезонні ботильйони з акцентним силуетом: натуральна шкіра з фактурою рептилії, всередині фліс, підбор 8 см."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11275"
+    },
+    {
+     "ru": "Функціональна блискавка збоку"
+    },
+    {
+     "ru": "Висота від п’яти 13 см · підбор 8 см"
+    },
+    {
+     "ru": "Виробництво — Туреччина"
+    }
+   ],
+   "colors": [
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#5c1424",
+     "photos": [
+      "DdV7EKTDcSj_4",
+      "DdV7EKTDcSj_1",
+      "DdV7EKTDcSj_5",
+      "DdV7EKTDcSj_6"
+     ]
+    }
+   ],
+   "photos": [
+    "DdV7EKTDcSj_4",
+    "DdV7EKTDcSj_1",
+    "DdV7EKTDcSj_5",
+    "DdV7EKTDcSj_6"
+   ],
+   "source": "DdV7EKTDcSj",
+   "date": "2026-09-16",
+   "isNew": false
+  },
+  {
+   "slug": "choboty-11391",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Чоботи з асиметричним верхом"
+   },
+   "price": 3500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Цупка шкіра, яка тримає форму, асиметричний зріз і трендова фурнітура. Демі — з байкою, зима — з хутром до кісточки."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11391–11423"
+    },
+    {
+     "ru": "Повна висота 49 см · підошва 4 см"
+    },
+    {
+     "ru": "Демі 11391 беж · 11392 білий · 11393 чорний · 11423 шоколад"
+    },
+    {
+     "ru": "Зима 11394 беж · 11395 білий · 11396 чорний · 11422 шоколад"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f7f5f0",
+     "photos": [
+      "DdOIAoNN-lH_f0",
+      "DdOIAoNN-lH_f8"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Беж"
+     },
+     "hex": "#d6c2a8",
+     "photos": [
+      "DdOIAoNN-lH_f1",
+      "DdOIAoNN-lH_f4"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DdOIAoNN-lH_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DdOIAoNN-lH_f0",
+    "DdOIAoNN-lH_f8",
+    "DdOIAoNN-lH_f1",
+    "DdOIAoNN-lH_f4",
+    "DdOIAoNN-lH_f6"
+   ],
+   "source": "DdOIAoNN-lH",
+   "date": "2026-09-13",
+   "isNew": false
+  },
+  {
+   "slug": "botylony-12311",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Ботильйони на підборі"
+   },
+   "price": 2500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "lead": {
+    "ru": "Зручний підбор і дуже трендовий дизайн: натуральна шкіра, всередині — байка по всій висоті."
+   },
+   "details": [
+    {
+     "ru": "Модель № 12311 / 12312"
+    },
+    {
+     "ru": "Висота від п’ятки 23 см · підбор 7 см"
+    },
+    {
+     "ru": "12311 чорний · 12312 шоколад"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "DdCipESNcX__f1",
+      "DdCipESNcX__f5",
+      "DdCipESNcX__f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DdCipESNcX__f1",
+    "DdCipESNcX__f5",
+    "DdCipESNcX__f3"
+   ],
+   "source": "DdCipESNcX_",
+   "date": "2026-09-08",
+   "isNew": false
+  },
+  {
+   "slug": "mokasyny-11200",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Мокасини ручної роботи"
+   },
+   "price": 2850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Декоративний шов виконаний вручну — акуратна робота й увага до кожної деталі. М’яка матова шкіра з натуральним шкіряним підкладом."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11200"
+    },
+    {
+     "ru": "Підошва позаду 2 см"
+    },
+    {
+     "ru": "Виробництво — Україна (Харків)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dc5bG5jjXSB_2",
+      "Dc5bG5jjXSB_0",
+      "Dc5bG5jjXSB_3",
+      "Dc5bG5jjXSB_7"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc5bG5jjXSB_2",
+    "Dc5bG5jjXSB_0",
+    "Dc5bG5jjXSB_3",
+    "Dc5bG5jjXSB_7"
+   ],
+   "source": "Dc5bG5jjXSB",
+   "date": "2026-09-05",
+   "isNew": false
+  },
+  {
+   "slug": "choboty-11202",
+   "cat": "shoes",
+   "fabric": "leather",
+   "name": {
+    "ru": "Формовані жокейські чоботи"
+   },
+   "price": 4200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Натуральна шкіра, байка по всій довжині, знімний ремінець і вкорочена робоча блискавка."
+   },
+   "details": [
+    {
+     "ru": "Модель № 11202"
+    },
+    {
+     "ru": "Висота від п’яти 36 см"
+    },
+    {
+     "ru": "Виробництво — Україна (Харків)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a2c22",
+     "photos": [
+      "Dcvo08RNgJF_f0",
+      "Dcvo08RNgJF_f2",
+      "Dcvo08RNgJF_f5",
+      "Dcvo08RNgJF_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcvo08RNgJF_f0",
+    "Dcvo08RNgJF_f2",
+    "Dcvo08RNgJF_f5",
+    "Dcvo08RNgJF_f8"
+   ],
+   "source": "Dcvo08RNgJF",
+   "date": "2026-09-01",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "lak": {
+   "ru": "Лак і глянець"
+  },
+  "plash": {
+   "ru": "Плащівка"
+  },
+  "fur": {
+   "ru": "Еко-хутро"
+  },
+  "cotton": {
+   "ru": "Котон і джинс"
+  },
+  "wool": {
+   "ru": "Вовна і кашемір"
+  },
+  "ecoleather": {
+   "ru": "Екошкіра і замш"
+  },
+  "satin": {
+   "ru": "Атлас, шовк, сатин"
+  },
+  "sequin": {
+   "ru": "Паєтки і сітка"
+  },
+  "velvet": {
+   "ru": "Оксамит і трикотаж"
+  },
+  "tweed": {
+   "ru": "Твід"
+  },
+  "knit": {
+   "ru": "В’язка"
+  },
+  "fleece": {
+   "ru": "Фліс і тринитка"
+  },
+  "velour": {
+   "ru": "Велюр"
+  },
+  "leather": {
+   "ru": "Натуральна шкіра"
+  },
+  "suede": {
+   "ru": "Натуральна замша"
+  }
+ },
+ "cats": [
+  {
+   "id": "puffers",
+   "name": {
+    "ru": "Пуфери"
+   },
+   "lead": {
+    "ru": "Лак, глянець і біопух"
+   },
+   "cover": "DfgpxqZjQhT_2"
+  },
+  {
+   "id": "outer",
+   "name": {
+    "ru": "Куртки та шуби"
+   },
+   "lead": {
+    "ru": "Тренчі, бомбери, пальто, еко-хутро"
+   },
+   "cover": "DgzbXR8DTaH_0"
+  },
+  {
+   "id": "dresses",
+   "name": {
+    "ru": "Сукні"
+   },
+   "lead": {
+    "ru": "Святковий сезон і вечірні виходи"
+   },
+   "cover": "Dg7rK4hNB9A_f2"
+  },
+  {
+   "id": "suits",
+   "name": {
+    "ru": "Костюми"
+   },
+   "lead": {
+    "ru": "Твід, в’язка, фліс і велюр"
+   },
+   "cover": "DezS9iSDepP_0"
+  },
+  {
+   "id": "knit",
+   "name": {
+    "ru": "Трикотаж і фліс"
+   },
+   "lead": {
+    "ru": "Светри, кардигани, зіпки"
+   },
+   "cover": "DeJlRVPjTJ6_0"
+  },
+  {
+   "id": "basics",
+   "name": {
+    "ru": "Сорочки та низи"
+   },
+   "lead": {
+    "ru": "Сорочки, штани, шорти, боді"
+   },
+   "cover": "DfccTkLjSfd_0"
+  },
+  {
+   "id": "shoes",
+   "name": {
+    "ru": "Взуття"
+   },
+   "lead": {
+    "ru": "Натуральна шкіра і замша"
+   },
+   "cover": "DgCthZWMut2_f0"
+  }
+ ],
+ "ed": {
+  "DeFWgDdtI63_f0": [
+   720,
+   1280
+  ],
+  "DfgpxqZjQhT_0": [
+   960,
+   1280
+  ],
+  "DgKd8k2Dcxy_0": [
+   1400,
+   1867
+  ],
+  "Dg7rK4hNB9A_f2": [
+   720,
+   1280
+  ],
+  "DgSTPUMDZQq_2": [
+   1400,
+   1867
+  ],
+  "DgsHOxGNPZ9_f8": [
+   720,
+   1280
+  ],
+  "DezS9iSDepP_0": [
+   960,
+   1280
+  ],
+  "Dej6XD6t9W4_f0": [
+   720,
+   1280
+  ],
+  "DfCU4PxtB4A_f5": [
+   720,
+   1280
+  ],
+  "DgzbXR8DTaH_4": [
+   960,
+   1280
+  ],
+  "DgVNMCnDUXW_0": [
+   1400,
+   1867
+  ],
+  "DdfxT2qDUu0_7": [
+   960,
+   1280
+  ],
+  "Dg7kTE9jek1_3": [
+   1206,
+   1578
+  ],
+  "DgSTPUMDZQq_4": [
+   1400,
+   1867
+  ],
+  "Dg5lSB3jaqM_0": [
+   1319,
+   1748
+  ],
+  "DgkUQFLDRvc_0": [
+   1400,
+   1867
+  ],
+  "DgspNxoDfBe_2": [
+   1400,
+   1867
+  ],
+  "DeJlRVPjTJ6_8": [
+   960,
+   1280
+  ],
+  "DfSf4PmjU7K_2": [
+   960,
+   1281
+  ],
+  "DgM5d7ftI2t_f7": [
+   720,
+   1280
+  ],
+  "DgzbXR8DTaH_6": [
+   960,
+   1280
+  ],
+  "DdT33tMDf76_1": [
+   960,
+   1280
+  ],
+  "DfccTkLjSfd_8": [
+   960,
+   1280
+  ],
+  "Dc-QInKDQpQ_6": [
+   1400,
+   1867
+  ],
+  "DeSYjATDBrH_8": [
+   960,
+   1280
+  ],
+  "DdjR-63jVUJ_4": [
+   1400,
+   1867
+  ]
+ }
+}
