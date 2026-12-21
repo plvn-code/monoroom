@@ -7,7 +7,7 @@
 - Bag → order text → Telegram @MONOROOM23 (bot not set up yet); Нова Пошта or delivery abroad in checkout.
 - Pages: home, catalogue (filters by material and size, search by name / model number), product, about,
   info: як замовити, доставка-оплата-обмін, як підібрати розмір (shoe insole table), контакти. 4 muted reels.
-- Local git only — not on GitHub / Vercel yet.
+- Live 2026-12-21: https://monoroom.vercel.app (Vercel vladgogal, project monoroom) + GitHub https://github.com/plvn-code/monoroom (public). Redeploy: `~/Desktop/_ig/ship.sh monoroom monoroom monoroom`.
 
 ## Questions for the client
 1. Logo — now «MONOROOM» set in Playfair Display capitals. Send the logo file if there is one.

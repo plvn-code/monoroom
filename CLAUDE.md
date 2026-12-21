@@ -16,6 +16,7 @@
 - Checkout: Нова Пошта or «За кордон»; order text goes to Telegram @MONOROOM23 (`site.chat = "telegram"`).
 - Wordmark «MONOROOM» (text, Playfair); favicon/OG from `scripts/brand.py`.
 - Screenshots: `node ~/Desktop/_ig/cdpshot.mjs <url> <out.png> <width> [mobile=1]` (pass `0` for desktop).
+- Live: https://monoroom.vercel.app (Vercel vladgogal) + GitHub plvn-code/monoroom; redeploy `~/Desktop/_ig/ship.sh monoroom monoroom monoroom`.
 - Raw IG media deleted after the build; `research/ig.json` keeps captions. CDN links expire → re-scrape with
   `~/Desktop/_ig/scrape.js` (Playwright, profile page) → `~/Desktop/_ig/monoroom.json`.
 
